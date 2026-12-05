@@ -26,20 +26,19 @@
     "noUncheckedSideEffectImports": true,
 
     /* Path aliases */
-    "baseUrl": "src",
     "paths": {
-      "*": ["src/*"],
-      "@assets/*": ["assets/*"],
-      "@api/*": ["api/*"],
-      "@app/*": ["app/*"],
-      "@pages/*": ["app/pages/*"],
-      "@store/*": ["app/store/*"],
-      "@config/*": ["config/*"],
-      "@constants/*": ["constants/*"],
-      "@components/*": ["components/*"],
-      "@services/*": ["services/*"],
-      "@shared/*": ["shared/*"],
-      "@utils/*": ["utils/*"]
+      "*": ["./src/*"],
+      "@assets/*": ["./src/assets/*"],
+      "@api/*": ["./src/api/*"],
+      "@app/*": ["./src/app/*"],
+      "@pages/*": ["./src/app/pages/*"],
+      "@store/*": ["./src/app/store/*"],
+      "@config/*": ["./src/config/*"],
+      "@constants/*": ["./src/constants/*"],
+      "@components/*": ["./src/components/*"],
+      "@services/*": ["./src/services/*"],
+      "@shared/*": ["./src/shared/*"],
+      "@utils/*": ["./src/utils/*"]
     }
   },
   "include": ["src"]

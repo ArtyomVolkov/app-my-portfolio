@@ -7,9 +7,7 @@ export default defineConfig(({ mode }) => {
   const isProduction = mode === 'production';
   const plugins = [
     react({
-      babel: {
-        plugins: [['babel-plugin-react-compiler']],
-      },
+      compiler: true,
     }),
   ];
 
