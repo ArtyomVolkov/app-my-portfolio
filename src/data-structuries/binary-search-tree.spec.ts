@@ -9,10 +9,10 @@ describe('BinarySearchTree', () => {
     bst.insert(5);
     bst.insert(3);
     bst.insert(7);
-    expect(bst.toArray()).toEqual([5,3,7]);
+    expect(bst.toArray()).toEqual([5, 3, 7]);
     bst.insert(2);
     bst.insert(1);
-    expect(bst.toArray()).toEqual([5,3,2,1,7]);
+    expect(bst.toArray()).toEqual([5, 3, 2, 1, 7]);
   });
 
   test('delete', () => {
@@ -29,7 +29,7 @@ describe('BinarySearchTree', () => {
     bst.delete(3);
     expect(bst.delete(11)).toEqual(false);
     expect(bst.find(3)).toEqual(null);
-    expect(bst.toArray()).toEqual([5,7,9]);
+    expect(bst.toArray()).toEqual([5, 7, 9]);
     bst.delete(7);
     expect(bst.toArray()).toEqual([5]);
   });
@@ -61,13 +61,13 @@ describe('BinarySearchTree', () => {
     bst.insert(9);
     bst.insert(4);
     bst.insert(2);
-    expect(bst.toArray(true)).toEqual([2,3,4,6,8,9]);
+    expect(bst.toArray(true)).toEqual([2, 3, 4, 6, 8, 9]);
   });
 
   test('getMin', () => {
     const bst = new BST<number>();
 
-    expect(bst.getMin()).toBe(undefined)
+    expect(bst.getMin()).toBe(undefined);
     bst.insert(11);
     bst.insert(5);
     bst.insert(7);

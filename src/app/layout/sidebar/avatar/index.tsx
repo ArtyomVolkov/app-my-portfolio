@@ -6,9 +6,9 @@ import IconButton from '@mui/material/IconButton';
 import styles from './style.module.scss';
 
 interface IAvatar {
-  title: string,
-  subtitle: string,
-  image?: any
+  title: string;
+  subtitle: string;
+  image?: any;
 }
 
 const Avatar: React.FC<IAvatar> = ({ title, subtitle, image }) => {
@@ -18,9 +18,11 @@ const Avatar: React.FC<IAvatar> = ({ title, subtitle, image }) => {
     <div className={styles.avatar}>
       <IconButton>
         <MuiAvatar>
-          {
-            !image ? `${firstName[0]}${lastName[0]}` : <img src={image} alt="avatar" width={40} height={40} />
-          }
+          {!image ? (
+            `${firstName[0]}${lastName[0]}`
+          ) : (
+            <img src={image} alt="avatar" width={40} height={40} />
+          )}
         </MuiAvatar>
       </IconButton>
       <div className={styles.info}>

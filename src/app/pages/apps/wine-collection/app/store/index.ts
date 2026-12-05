@@ -44,11 +44,7 @@ type TState = {
 };
 
 type JSONValue =
-  | string
-  | number
-  | boolean
-  | { [x: string]: JSONValue }
-  | Array<JSONValue>;
+  string | number | boolean | { [x: string]: JSONValue } | Array<JSONValue>;
 
 type TActions = {
   setUser: (data: TUser | null) => void;
@@ -89,7 +85,7 @@ export const useStore = create<TState>((set, get) => ({
         (data) => {
           actions.setUser(data as TUser);
         },
-        () => actions.setUser(null)
+        () => actions.setUser(null),
       );
     },
     setUser: async (authData) => {

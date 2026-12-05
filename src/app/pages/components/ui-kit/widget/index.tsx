@@ -1,12 +1,12 @@
-import { useState, useRef, useEffect } from "react";
+import { useState, useRef, useEffect } from 'react';
 
-import TABS from "@pages/components/ui-kit/widget/tabs";
-import { ModalProvider } from "@shared/components/ui-kit/modal";
-import { SnackbarProvider } from "@shared/components/ui-kit/snackbar";
+import TABS from '@pages/components/ui-kit/widget/tabs';
+import { ModalProvider } from '@shared/components/ui-kit/modal';
+import { SnackbarProvider } from '@shared/components/ui-kit/snackbar';
 
-import { mergeClassNames } from "@utils/common";
+import { mergeClassNames } from '@utils/common';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 const UiKitWidget = () => {
   const previewRef = useRef<HTMLDivElement>(null);
@@ -31,7 +31,9 @@ const UiKitWidget = () => {
     <div className={styles.uiKitWidget}>
       <div className={styles.layout}>
         <ModalProvider>
-          <SnackbarProvider settings={{ position: "bottom-right", stackLimit: 3 }}>
+          <SnackbarProvider
+            settings={{ position: 'bottom-right', stackLimit: 3 }}
+          >
             <ul className={styles.nav}>
               {TABS.map((item) => (
                 <li

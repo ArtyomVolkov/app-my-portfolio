@@ -1,0 +1,7 @@
+pnpm format
+
+git diff --cached --name-only --diff-filter=ACMR | while IFS= read -r file; do
+  if [ -f "$file" ]; then
+    git add -- "$file"
+  fi
+done

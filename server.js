@@ -1,4 +1,4 @@
-import express from "express";
+import express from 'express';
 
 const app = express();
 
@@ -8,5 +8,5 @@ app.listen(3000, (error) => {
   if (error) {
     throw error;
   }
-  console.log("App is listening on port 3000!\n");
+  console.log('App is listening on port 3000!\n');
 });

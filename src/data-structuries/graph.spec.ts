@@ -25,9 +25,17 @@ describe('Graph', () => {
     graph.addEdge(1, 3);
 
     expect(graph.hasEdge(1, 3)).toBeTruthy();
-    expect(graph.getEdges).toEqual([[1,2], [1,3]]);
+    expect(graph.getEdges).toEqual([
+      [1, 2],
+      [1, 3],
+    ]);
     graph.addEdge(1, 4, true);
-    expect(graph.getEdges).toEqual([[1,2], [1,3], [1,4], [4,1]]);
+    expect(graph.getEdges).toEqual([
+      [1, 2],
+      [1, 3],
+      [1, 4],
+      [4, 1],
+    ]);
   });
 
   test('removeVertex', () => {
@@ -57,7 +65,7 @@ describe('Graph', () => {
     graph.addEdge(3, 9, true);
     graph.addEdge(3, 8, true);
 
-    expect(graph.getRelations(3)).toEqual([5,7,9,8]);
+    expect(graph.getRelations(3)).toEqual([5, 7, 9, 8]);
     expect(graph.hasEdge(3, 7)).toBeTruthy();
     expect(graph.hasEdge(3, 9)).toBeTruthy();
     graph.removeEdge(3, 7);
@@ -108,9 +116,9 @@ describe('Graph', () => {
     graph.addEdge('J', 'K');
 
     graph.breadthSearch('A', (edge) => path.push(edge));
-    expect(path).toEqual(['A','1','2','3','F','J','K']);
+    expect(path).toEqual(['A', '1', '2', '3', 'F', 'J', 'K']);
     path = [];
     graph.breadthSearch('3', (edge) => path.push(edge));
-    expect(path).toEqual(['3','2','F','J', '1', 'K']);
+    expect(path).toEqual(['3', '2', 'F', 'J', '1', 'K']);
   });
 });

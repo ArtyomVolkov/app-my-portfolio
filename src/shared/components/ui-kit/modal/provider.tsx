@@ -21,7 +21,7 @@ type ModalProps = {
   backDropClose?: boolean;
   onClose?: (
     e: React.MouseEvent<HTMLDivElement>,
-    reason: 'backdrop' | 'closeButton' | 'escape'
+    reason: 'backdrop' | 'closeButton' | 'escape',
   ) => void;
   classes?: {
     root?: string;
@@ -52,7 +52,7 @@ const ModalProvider: React.FC<ModalProviderProps> = ({ children }) => {
       if (modal.terminate) {
         terminate(
           modal.name,
-          modal.animationDuration ?? DefaultSettings.animationDuration
+          modal.animationDuration ?? DefaultSettings.animationDuration,
         );
       }
     });
@@ -96,7 +96,7 @@ const ModalProvider: React.FC<ModalProviderProps> = ({ children }) => {
   const terminate = (name: string, duration: number) => {
     setTimeout(() => {
       setModals((prevModals) =>
-        prevModals.filter((modal) => modal.name !== name)
+        prevModals.filter((modal) => modal.name !== name),
       );
     }, duration);
   };

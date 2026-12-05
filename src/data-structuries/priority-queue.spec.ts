@@ -42,13 +42,13 @@ describe('priority-queue', () => {
     const pQueue = new PriorityQueue<Array<number>>();
 
     expect(pQueue.isEmpty()).toBeTruthy();
-    pQueue.add([0, [1,2,3]]);
-    pQueue.add([1, [4,5,6]]);
-    pQueue.add([2, [7,8,9]]);
-    expect(pQueue.contains([0, [1,2,3]])).toBeTruthy();
+    pQueue.add([0, [1, 2, 3]]);
+    pQueue.add([1, [4, 5, 6]]);
+    pQueue.add([2, [7, 8, 9]]);
+    expect(pQueue.contains([0, [1, 2, 3]])).toBeTruthy();
     pQueue.remove();
-    expect(pQueue.contains([0, [1,2,3]])).toBeFalsy();
-    expect(pQueue.peek()).toEqual([4,5,6]);
+    expect(pQueue.contains([0, [1, 2, 3]])).toBeFalsy();
+    expect(pQueue.peek()).toEqual([4, 5, 6]);
 
     const pQueue1 = new PriorityQueue<string>();
     expect(pQueue1.contains([1, '321'])).toBeFalsy();

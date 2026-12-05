@@ -1,8 +1,8 @@
-import React from "react";
+import React from 'react';
 
-import { mergeClassNames } from "@utils/common";
+import { mergeClassNames } from '@utils/common';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 type Color = {
   name: string;
@@ -45,7 +45,7 @@ const ColorPalette: React.FC<ColorPaletteProps> = ({
         {
           width: `${(colors.length - 1) * 5}ch`,
           outlineColor: outlineColor || colors[0].hex,
-          "--palette-shadow-color": textColor,
+          '--palette-shadow-color': textColor,
         } as React.CSSProperties
       }
     >

@@ -1,9 +1,9 @@
-import React, { useEffect, useCallback } from "react";
-import debounce from "lodash/debounce";
+import React, { useEffect, useCallback } from 'react';
+import debounce from 'lodash/debounce';
 
-import { mergeClassNames } from "@utils/common";
+import { mergeClassNames } from '@utils/common';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 const DEBOUNCE = {
   delay: 250,
@@ -13,7 +13,7 @@ const DEBOUNCE = {
 
 const hideCheckFit = (
   ulRef: React.RefObject<HTMLUListElement>,
-  list: NodeListOf<ChildNode>
+  list: NodeListOf<ChildNode>,
 ) => {
   for (let i = 0; i < list.length - 1; i++) {
     if (ulRef.current.scrollWidth <= ulRef.current.clientWidth) {
@@ -33,7 +33,7 @@ const hideCheckFit = (
 
 const showCheckFit = (
   ulRef: React.RefObject<HTMLUListElement>,
-  list: NodeListOf<ChildNode>
+  list: NodeListOf<ChildNode>,
 ) => {
   const hiddenItems: HTMLLIElement[] = [];
   let visibleContentWidth = 0;
@@ -94,7 +94,11 @@ type BreadcrumbProps = {
   };
 };
 
-const Breadcrumb: React.FC<BreadcrumbProps> = ({ options, onSelect, classes }) => {
+const Breadcrumb: React.FC<BreadcrumbProps> = ({
+  options,
+  onSelect,
+  classes,
+}) => {
   const ulRef = React.useRef<HTMLUListElement>(null);
 
   useEffect(() => {
@@ -138,13 +142,13 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({ options, onSelect, classes }) =
       leading: DEBOUNCE.leading,
       trailing: DEBOUNCE.trailing,
     }),
-    [debounce]
+    [debounce],
   );
 
   const handleClick = (
     e: React.MouseEvent,
     option: BreadcrumbOption,
-    index: number
+    index: number,
   ) => {
     e.preventDefault();
     onSelect?.(option, index);
@@ -161,7 +165,7 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({ options, onSelect, classes }) =
         ])}
       >
         <a
-          href={option.link || "#"}
+          href={option.link || '#'}
           onClick={(e) => handleClick(e, option, index)}
           className={styles.breadcrumbLink}
         >

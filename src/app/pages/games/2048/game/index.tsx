@@ -110,7 +110,7 @@ const Game2048 = () => {
     setAnimation(
       gridRef as React.RefObject<HTMLDivElement>,
       cellIndex,
-      styles.appearAnimation
+      styles.appearAnimation,
     );
   };
 
@@ -119,7 +119,7 @@ const Game2048 = () => {
       setAnimation(
         gridRef as React.RefObject<HTMLDivElement>,
         item,
-        styles.mergeAnimation
+        styles.mergeAnimation,
       );
     });
   };

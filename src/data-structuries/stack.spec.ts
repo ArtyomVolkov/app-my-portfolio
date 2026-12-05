@@ -61,7 +61,7 @@ describe('stack', () => {
   });
 
   test('peek', () => {
-    type User = { name: string, age: number };
+    type User = { name: string; age: number };
     const stack = new Stack<User>();
 
     expect(stack.peek()).toBe(undefined);
@@ -82,15 +82,15 @@ describe('stack', () => {
   });
 
   test('clone', () => {
-    type User = { name: string, age: number };
+    type User = { name: string; age: number };
     const stack = new Stack<User>();
     const user1 = {
       name: 'User 1',
-      age: 30
+      age: 30,
     };
     const user2 = {
       name: 'User 2',
-      age: 31
+      age: 31,
     };
 
     stack.push(user1);
@@ -103,21 +103,21 @@ describe('stack', () => {
     expect(users).toEqual([
       {
         name: 'User 1',
-        age: 30
+        age: 30,
       },
       {
         name: 'User 2',
-        age: 31
-      }
+        age: 31,
+      },
     ]);
   });
 
   test('toString', () => {
     const stack = new Stack<Array<number>>();
 
-    stack.push([1,2,3]);
-    stack.push([4,5,6]);
-    stack.push([7,8,9]);
+    stack.push([1, 2, 3]);
+    stack.push([4, 5, 6]);
+    stack.push([7, 8, 9]);
 
     expect(stack.toString()).toEqual('[[1,2,3],[4,5,6],[7,8,9]]');
   });

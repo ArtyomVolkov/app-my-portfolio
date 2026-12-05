@@ -1,13 +1,15 @@
-import HomeRoundedIcon from "@mui/icons-material/HomeRounded";
-import ClassRoundedIcon from "@mui/icons-material/ClassRounded";
-import CategoryRoundedIcon from "@mui/icons-material/CategoryRounded";
-import AcUnitRoundedIcon from "@mui/icons-material/AcUnitRounded";
-import Divider from "@shared/components/ui-kit/divider";
+import HomeRoundedIcon from '@mui/icons-material/HomeRounded';
+import ClassRoundedIcon from '@mui/icons-material/ClassRounded';
+import CategoryRoundedIcon from '@mui/icons-material/CategoryRounded';
+import AcUnitRoundedIcon from '@mui/icons-material/AcUnitRounded';
+import Divider from '@shared/components/ui-kit/divider';
 
-import Breadcrumb, { type BreadcrumbOption } from "@shared/components/ui-kit/breadcrumb";
-import Section from "@shared/components/section";
+import Breadcrumb, {
+  type BreadcrumbOption,
+} from '@shared/components/ui-kit/breadcrumb';
+import Section from '@shared/components/section';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 const MORE_OPTIONS = new Array(3).fill(1).map((_, index) => ({
   label: `Option ${index + 1}`,
@@ -16,22 +18,22 @@ const MORE_OPTIONS = new Array(3).fill(1).map((_, index) => ({
 
 const BREADCRUMBS = [
   {
-    title: "Default",
+    title: 'Default',
     icon: false,
     link: false,
   },
   {
-    title: "With Icons",
+    title: 'With Icons',
     icon: true,
     link: false,
   },
   {
-    title: "With Links",
+    title: 'With Links',
     icon: true,
     link: true,
   },
   {
-    title: "Many Items",
+    title: 'Many Items',
     icon: true,
     link: true,
     more: MORE_OPTIONS,
@@ -40,7 +42,7 @@ const BREADCRUMBS = [
 
 const BreadcrumbTab = () => {
   const handleSelect = (option: BreadcrumbOption, index: number) => {
-    console.log("Selected option:", option, "at index:", index);
+    console.log('Selected option:', option, 'at index:', index);
   };
 
   return (
@@ -59,26 +61,26 @@ const BreadcrumbTab = () => {
                 onSelect={handleSelect}
                 options={[
                   {
-                    label: "Home",
-                    link: item.link ? "/" : '',
+                    label: 'Home',
+                    link: item.link ? '/' : '',
                     icon: item.icon && <HomeRoundedIcon />,
                   },
                   {
-                    label: "Category",
-                    link: item.link ? "/category" : '',
+                    label: 'Category',
+                    link: item.link ? '/category' : '',
                     icon: item.icon && <CategoryRoundedIcon />,
                   },
                   {
-                    label: "Subcategory",
-                    link: item.link ? "/category/subcategory" : '',
+                    label: 'Subcategory',
+                    link: item.link ? '/category/subcategory' : '',
                     icon: item.icon && <ClassRoundedIcon />,
                   },
                   {
-                    label: "Subcategory 1",
-                    link: item.link ? "/category/subcategory/item" : '',
+                    label: 'Subcategory 1',
+                    link: item.link ? '/category/subcategory/item' : '',
                     icon: item.icon && <AcUnitRoundedIcon />,
                   },
-                  ...(item.more ? item.more : [])
+                  ...(item.more ? item.more : []),
                 ]}
               />
             </article>

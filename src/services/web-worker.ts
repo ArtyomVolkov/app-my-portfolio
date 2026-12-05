@@ -6,8 +6,8 @@ class WebWorkerService {
   }
 
   invokeFunction = async (func: Function, ...args: any[]): Promise<any> => {
-    if (typeof Worker === "undefined") {
-      console.error("Web Workers are not supported in this environment.");
+    if (typeof Worker === 'undefined') {
+      console.error('Web Workers are not supported in this environment.');
       return;
     }
     if (this.worker) {
@@ -23,7 +23,7 @@ class WebWorkerService {
         postMessage(result);
       }`,
         ],
-        { type: "application/javascript" }
+        { type: 'application/javascript' },
       );
       const blobURL = URL.createObjectURL(blob);
       const worker = new Worker(blobURL);
@@ -35,7 +35,7 @@ class WebWorkerService {
       worker.onerror = function (e) {
         reject(e.message);
         worker.terminate();
-      }
+      };
       worker.postMessage(args);
     });
   };

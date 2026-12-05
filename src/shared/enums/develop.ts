@@ -4,8 +4,8 @@ export const Language = {
   DART: 'dart',
   JAVA: 'java',
   OBJECTIVE_C: 'objectiveC',
-  PYTHON: 'python'
-}
+  PYTHON: 'python',
+};
 
 export const Tool = {
   NPM: 'npm',
@@ -27,8 +27,8 @@ export const Tool = {
   AZURE: 'azure',
   DOCKER: 'docker',
   XCODE: 'xCode',
-  ANDROID_STUDIO: 'androidStudio'
-}
+  ANDROID_STUDIO: 'androidStudio',
+};
 
 export const Technology = {
   NODE: 'node',
@@ -83,11 +83,11 @@ export const Technology = {
   KANBAN: 'kanban',
   LEAN: 'lean',
   EXP: 'exp',
-  PEXELS: 'pexels'
-}
+  PEXELS: 'pexels',
+};
 
 export const Development = {
   PL: 'language',
   TOOL: 'tool',
   TECHNOLOGY: 'technology',
-}
+};

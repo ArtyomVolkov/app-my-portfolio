@@ -4,7 +4,7 @@ export const Level = {
   Hard: 25,
 };
 
-export type Level = typeof Level[keyof typeof Level];
+export type Level = (typeof Level)[keyof typeof Level];
 export type Matrix = Array<Array<number>>;
 
 class SudokuGenerator {
@@ -26,7 +26,7 @@ class SudokuGenerator {
 
   static isFinish = (data: Matrix, filled: Matrix): boolean => {
     return !data.some((itemRow, row) =>
-      itemRow.some((item, cell) => filled[row][cell] !== item)
+      itemRow.some((item, cell) => filled[row][cell] !== item),
     );
   };
 

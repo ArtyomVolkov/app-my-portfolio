@@ -1,11 +1,11 @@
-import Main from "@app/layout/main";
-import TechnologyList from "@shared/components/lists/technologies";
-import MemoryWidget from "@pages/widgets/memory/widget";
-import WebWorkerWidget from "@pages/widgets/memory/worker-widget";
+import Main from '@app/layout/main';
+import TechnologyList from '@shared/components/lists/technologies';
+import MemoryWidget from '@pages/widgets/memory/widget';
+import WebWorkerWidget from '@pages/widgets/memory/worker-widget';
 
-import { TECHNOLOGIES } from "@pages/widgets/memory/data";
+import { TECHNOLOGIES } from '@pages/widgets/memory/data';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 const Memory = () => {
   return (

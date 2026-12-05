@@ -1,7 +1,10 @@
 /*
    R = [n(Σxy) − ΣxΣy] / √[n(Σx²) − (Σx)²][n(Σy²) − (Σy)²]
  */
-export const getPearsonCorrelation = (x: Array<number>, y: Array<number>): number => {
+export const getPearsonCorrelation = (
+  x: Array<number>,
+  y: Array<number>,
+): number => {
   if (x.length < 5 || y.length < 5) {
     throw Error('The sample size is too small to allow a reliable calculation');
   }
@@ -9,10 +12,12 @@ export const getPearsonCorrelation = (x: Array<number>, y: Array<number>): numbe
     throw Error('Items count of x should be equal to y');
   }
   const getMean = (data: Array<number>) => {
-    return data.reduce((acc, item) => {
-      acc += item;
-      return acc;
-    }, 0) / data.length;
+    return (
+      data.reduce((acc, item) => {
+        acc += item;
+        return acc;
+      }, 0) / data.length
+    );
   };
 
   const [xMean, yMean] = [getMean(x), getMean(y)];
@@ -22,7 +27,7 @@ export const getPearsonCorrelation = (x: Array<number>, y: Array<number>): numbe
     let xDiff = x[i] - xMean;
     let yDiff = y[i] - yMean;
 
-    num += (xDiff * yDiff);
+    num += xDiff * yDiff;
     dx += Math.pow(xDiff, 2);
     dy += Math.pow(yDiff, 2);
   }

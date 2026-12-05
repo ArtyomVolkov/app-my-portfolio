@@ -1,4 +1,4 @@
-@use "../../../../assets/styles/style-guide.scss";
+@use '../../../../assets/styles/style-guide.scss';
 
 .Dropdown {
   --dd-background: var(--bg-color, #ffffff);
@@ -63,19 +63,19 @@
     }
   }
 
-  &[data-size="small"] {
+  &[data-size='small'] {
     font-size: 14px;
   }
 
-  &[data-size="medium"] {
+  &[data-size='medium'] {
     font-size: 18px;
   }
 
-  &[data-size="large"] {
+  &[data-size='large'] {
     font-size: 24px;
   }
 
-  &[data-disabled="true"] {
+  &[data-disabled='true'] {
     opacity: 0.35;
     pointer-events: none;
   }
@@ -215,28 +215,28 @@
       $thumb-border: 2px
     );
 
-    &[data-anchor="top"] {
+    &[data-anchor='top'] {
       animation:
         fadeIn 0.35s ease forwards,
         slideUp 0.35s ease forwards;
       box-shadow: 0 -4px 8px var(--box-shadow-color);
     }
 
-    &[data-anchor="bottom"] {
+    &[data-anchor='bottom'] {
       animation:
         fadeIn 0.35s ease forwards,
         slideDown 0.35s ease forwards;
     }
 
-    &[data-size="small"] {
+    &[data-size='small'] {
       font-size: 14px;
     }
 
-    &[data-size="medium"] {
+    &[data-size='medium'] {
       font-size: 18px;
     }
 
-    &[data-size="large"] {
+    &[data-size='large'] {
       font-size: 24px;
     }
 

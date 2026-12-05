@@ -1,24 +1,22 @@
-const appVersion = require("../package.json").version;
+const appVersion = require('../package.json').version;
 
 (function () {
   const CACHE_NAME = `portfolio-app-cache: ${appVersion}`;
   const CACHE_URLS = [
-    "/index.html",
-    "/src/assets/images/*.*",
-    "/[main.]*.js",
-    "/*.json",
-    "/*.css",
+    '/index.html',
+    '/src/assets/images/*.*',
+    '/[main.]*.js',
+    '/*.json',
+    '/*.css',
   ];
-  const EXCLUDE_URLS = [
-    'service-worker.js',
-  ];
+  const EXCLUDE_URLS = ['service-worker.js'];
 
   const onInitCache = async () => {
     try {
       const cache = await caches.open(CACHE_NAME);
       await cache.addAll(CACHE_URLS);
     } catch (error) {
-      console.error("Service Worker: Cache initialization failed:", error);
+      console.error('Service Worker: Cache initialization failed:', error);
     }
   };
 
@@ -46,36 +44,36 @@ const appVersion = require("../package.json").version;
     const cache = await caches.open(CACHE_NAME);
     const cachedResponse = await cache.match(request);
 
-    return cachedResponse || Promise.reject("no-match-in-cache");
+    return cachedResponse || Promise.reject('no-match-in-cache');
   };
 
-  self.addEventListener("install", (event) => {
+  self.addEventListener('install', (event) => {
     event.waitUntil(onInitCache());
   });
 
-  self.addEventListener("activate", (event) => {
+  self.addEventListener('activate', (event) => {
     event.waitUntil(
-        caches.keys().then((cacheNames) => {
-          return Promise.all(
-            cacheNames.map((cacheName) => {
-              if (cacheName !== CACHE_NAME) {
-                console.log("Service Worker: Deleting old cache:", cacheName);
-                return caches.delete(cacheName);
-              }
-            })
-          );
-        })
+      caches.keys().then((cacheNames) => {
+        return Promise.all(
+          cacheNames.map((cacheName) => {
+            if (cacheName !== CACHE_NAME) {
+              console.log('Service Worker: Deleting old cache:', cacheName);
+              return caches.delete(cacheName);
+            }
+          }),
+        );
+      }),
     );
   });
 
-  self.addEventListener("fetch", (event) => {
-    if (EXCLUDE_URLS.some(url => event.request.url.endsWith(url))) {
+  self.addEventListener('fetch', (event) => {
+    if (EXCLUDE_URLS.some((url) => event.request.url.endsWith(url))) {
       return;
     }
     event.respondWith(
       onCheckNetwork(event.request, 400).catch(() =>
-        getCachedData(event.request)
-      )
+        getCachedData(event.request),
+      ),
     );
   });
 })();

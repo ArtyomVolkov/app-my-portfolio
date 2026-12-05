@@ -69,7 +69,7 @@ const MemoryWidget: React.FC<MemoryWidgetProps> = ({ ping = 500 }) => {
         }}
       >
         {`${formatBytes(memoryData.usedJSHeapSize)} / ${formatBytes(
-          memoryData.jsHeapSizeLimit
+          memoryData.jsHeapSizeLimit,
         )}`}
       </span>
       <span

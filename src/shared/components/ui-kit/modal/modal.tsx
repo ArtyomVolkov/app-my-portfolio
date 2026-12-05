@@ -1,12 +1,12 @@
-import React, { useEffect } from "react";
+import React, { useEffect } from 'react';
 
-import Typography from "../typography";
-import Button from "../button";
-import { type ModalProps as TModal, type ModalStoreData } from "./provider";
+import Typography from '../typography';
+import Button from '../button';
+import { type ModalProps as TModal, type ModalStoreData } from './provider';
 
-import { mergeClassNames } from "@utils/common";
+import { mergeClassNames } from '@utils/common';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 type MoveData = {
   isMoving: boolean;
@@ -20,7 +20,7 @@ type MoveData = {
   offsetY: number;
 };
 
-type ModalProps = TModal & Pick<ModalStoreData, "style" | "terminate">;
+type ModalProps = TModal & Pick<ModalStoreData, 'style' | 'terminate'>;
 
 const Modal: React.FC<ModalProps> = ({
   style,
@@ -53,10 +53,10 @@ const Modal: React.FC<ModalProps> = ({
   }, []);
 
   useEffect(() => {
-    document.addEventListener("keydown", onEscapePress);
+    document.addEventListener('keydown', onEscapePress);
 
     return () => {
-      document.removeEventListener("keydown", onEscapePress);
+      document.removeEventListener('keydown', onEscapePress);
     };
   }, [backDropClose, onClose]);
 
@@ -88,8 +88,8 @@ const Modal: React.FC<ModalProps> = ({
     };
     modalRef.current?.parentElement?.classList.add(styles.isMoving);
 
-    document.addEventListener("mousemove", onMouseMove);
-    document.addEventListener("mouseup", onMouseUp);
+    document.addEventListener('mousemove', onMouseMove);
+    document.addEventListener('mouseup', onMouseUp);
   };
 
   const onMouseMove = (e: MouseEvent) => {
@@ -127,43 +127,43 @@ const Modal: React.FC<ModalProps> = ({
       left = leftMax;
     }
 
-    modalRef.current.style.cursor = "grabbing";
+    modalRef.current.style.cursor = 'grabbing';
     modalRef.current.style.left = `${left}px`;
     modalRef.current.style.top = `${top}px`;
-    modalRef.current.style.outline = "2px solid var(--modal-outline-color)";
-    modalRef.current.style.position = "absolute";
+    modalRef.current.style.outline = '2px solid var(--modal-outline-color)';
+    modalRef.current.style.position = 'absolute';
   };
 
   const onMouseUp = () => {
     moveData.current.isMoving = false;
 
     if (modalRef.current) {
-      modalRef.current.style.outline = "none";
-      modalRef.current.style.cursor = "grab";
+      modalRef.current.style.outline = 'none';
+      modalRef.current.style.cursor = 'grab';
       modalRef.current?.parentElement?.classList.remove(styles.isMoving);
     }
-    document.removeEventListener("mousemove", onMouseMove);
-    document.removeEventListener("mouseup", onMouseUp);
+    document.removeEventListener('mousemove', onMouseMove);
+    document.removeEventListener('mouseup', onMouseUp);
   };
 
   const onBackdropClick = (e: React.MouseEvent<HTMLDivElement>) => {
     if (backDropClose) {
-      onClose?.(e, "backdrop");
+      onClose?.(e, 'backdrop');
     }
   };
 
   const onEscapePress = (e: KeyboardEvent) => {
-    if (e.key === "Escape" && backDropClose) {
-      onClose?.(e as unknown as React.MouseEvent<HTMLDivElement>, "escape");
+    if (e.key === 'Escape' && backDropClose) {
+      onClose?.(e as unknown as React.MouseEvent<HTMLDivElement>, 'escape');
     }
   };
 
   const onCloseButtonClick = (e: React.MouseEvent<HTMLButtonElement>) => {
-    onClose?.(e as unknown as React.MouseEvent<HTMLDivElement>, "closeButton");
+    onClose?.(e as unknown as React.MouseEvent<HTMLDivElement>, 'closeButton');
   };
 
   const renderHeader = () => {
-    if (typeof header === "string" || React.isValidElement(header)) {
+    if (typeof header === 'string' || React.isValidElement(header)) {
       return (
         <Typography variant="span" className={styles.title}>
           {header}

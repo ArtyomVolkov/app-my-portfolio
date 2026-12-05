@@ -1,27 +1,33 @@
-import Divider from "@shared/components/ui-kit/divider";
-import Section from "@shared/components/section";
-import Tabs from "@shared/components/ui-kit/tabs";
+import Divider from '@shared/components/ui-kit/divider';
+import Section from '@shared/components/section';
+import Tabs from '@shared/components/ui-kit/tabs';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 const DEFAULT_TABS = [
   {
-    key: "tab1",
-    label: "Tab 1",
-    icon: "🔥",
-    component: <div className={styles.tabContentPreview}>Content for Tab 1</div>,
+    key: 'tab1',
+    label: 'Tab 1',
+    icon: '🔥',
+    component: (
+      <div className={styles.tabContentPreview}>Content for Tab 1</div>
+    ),
   },
   {
-    key: "tab2",
-    icon: "💧",
-    label: "Tab 2",
-    component: <div className={styles.tabContentPreview}>Content for Tab 2</div>,
+    key: 'tab2',
+    icon: '💧',
+    label: 'Tab 2',
+    component: (
+      <div className={styles.tabContentPreview}>Content for Tab 2</div>
+    ),
   },
   {
-    key: "tab3",
-    icon: "🌳",
-    label: "Tab 3",
-    component: <div className={styles.tabContentPreview}>Content for Tab 3</div>,
+    key: 'tab3',
+    icon: '🌳',
+    label: 'Tab 3',
+    component: (
+      <div className={styles.tabContentPreview}>Content for Tab 3</div>
+    ),
   },
 ];
 
@@ -29,27 +35,33 @@ const TabVariants = {
   horizontal: [
     ...DEFAULT_TABS,
     {
-      key: "tab4",
-      icon: "⚡",
-      label: "Tab 4",
+      key: 'tab4',
+      icon: '⚡',
+      label: 'Tab 4',
       disabled: true,
-      component: <div className={styles.tabContentPreview}>Content for Tab 4</div>,
+      component: (
+        <div className={styles.tabContentPreview}>Content for Tab 4</div>
+      ),
     },
   ],
   vertical: [
     ...DEFAULT_TABS,
     {
-      key: "tab4",
-      icon: "⚡",
-      label: "Tab 4",
+      key: 'tab4',
+      icon: '⚡',
+      label: 'Tab 4',
       disabled: true,
-      component: <div className={styles.tabContentPreview}>Content for Tab 4</div>,
+      component: (
+        <div className={styles.tabContentPreview}>Content for Tab 4</div>
+      ),
     },
     {
-      key: "tab5",
-      icon: "🌟",
-      label: "Tab 5",
-      component: <div className={styles.tabContentPreview}>Content for Tab 5</div>,
+      key: 'tab5',
+      icon: '🌟',
+      label: 'Tab 5',
+      component: (
+        <div className={styles.tabContentPreview}>Content for Tab 5</div>
+      ),
     },
   ],
 };

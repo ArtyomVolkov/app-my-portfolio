@@ -1,12 +1,12 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState } from 'react';
 
-import Divider from "@shared/components/ui-kit/divider";
-import ScrollView from "@shared/components/ui-kit/scroll-view";
-import Section from "@shared/components/section";
+import Divider from '@shared/components/ui-kit/divider';
+import ScrollView from '@shared/components/ui-kit/scroll-view';
+import Section from '@shared/components/section';
 
-import { getLoremIpsum } from "@shared/api/commons";
+import { getLoremIpsum } from '@shared/api/commons';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 const ScrollViewTab = () => {
   const [loading, setLoading] = useState(true);
@@ -29,10 +29,18 @@ const ScrollViewTab = () => {
         that overflows the visible area.
       </p>
       <div className={styles.examples}>
-        <Section title="Scroll View Variants" classes={{ root: styles.scrollViewSection }}>
+        <Section
+          title="Scroll View Variants"
+          classes={{ root: styles.scrollViewSection }}
+        >
           <article className={styles.article}>
             <Divider title="Vertical" align="left" />
-            <ScrollView classes={{ root: styles.verticalScrollView, content: styles.content }}>
+            <ScrollView
+              classes={{
+                root: styles.verticalScrollView,
+                content: styles.content,
+              }}
+            >
               {loading ? (
                 <p>Loading...</p>
               ) : (
@@ -40,8 +48,14 @@ const ScrollViewTab = () => {
               )}
             </ScrollView>
             <Divider title="Horizontal" align="left" />
-            <ScrollView horizontal classes={{ root: styles.horizontalScrollView, content: styles.content }}>
-              <span style={{ width: "1500px", display: "inline-block" }}>
+            <ScrollView
+              horizontal
+              classes={{
+                root: styles.horizontalScrollView,
+                content: styles.content,
+              }}
+            >
+              <span style={{ width: '1500px', display: 'inline-block' }}>
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
                 nonne merninisti licere mihi ista probare, quae sunt a te dicta?
                 Refert tamen, quo modo.

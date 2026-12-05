@@ -26,7 +26,9 @@ class Queue<T> {
   // Complexity: O(n)
   contains(value: T): boolean {
     if (['object', 'function'].includes(typeof value)) {
-      return !!this.queue.find((item) => JSON.stringify(item) === JSON.stringify(value));
+      return !!this.queue.find(
+        (item) => JSON.stringify(item) === JSON.stringify(value),
+      );
     }
     return this.queue.includes(value);
   }

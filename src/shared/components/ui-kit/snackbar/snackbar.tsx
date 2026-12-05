@@ -1,11 +1,11 @@
-import React, { useEffect } from "react";
+import React, { useEffect } from 'react';
 
-import Button from "@shared/components/ui-kit/button";
-import { type SnackbarProps, type SnackbarStoreItem } from "./provider";
+import Button from '@shared/components/ui-kit/button';
+import { type SnackbarProps, type SnackbarStoreItem } from './provider';
 
-import { mergeClassNames } from "@utils/common";
+import { mergeClassNames } from '@utils/common';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 const DefaultSettings = {
   duration: 3000,
@@ -14,7 +14,7 @@ const DefaultSettings = {
 const Snackbar: React.FC<SnackbarProps & SnackbarStoreItem> = ({
   message,
   autoHide = true,
-  color = "default",
+  color = 'default',
   terminate = false,
   classes,
   duration = DefaultSettings.duration,

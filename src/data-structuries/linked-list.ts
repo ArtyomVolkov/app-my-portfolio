@@ -36,7 +36,7 @@ class LinkedList<T> {
   }
 
   // Complexity: O(n)
-  pop(): T|null {
+  pop(): T | null {
     let current = this.head;
     let prev: NodeItem<T> | null = null;
 
@@ -118,7 +118,7 @@ class LinkedList<T> {
     let current = this.head;
 
     while (current) {
-      size+=1;
+      size += 1;
       current = current.next;
     }
 

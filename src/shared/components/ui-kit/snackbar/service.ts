@@ -1,4 +1,8 @@
-import { type SnackbarContextType, type SnackbarSettings, type SnackbarData } from './provider';
+import {
+  type SnackbarContextType,
+  type SnackbarSettings,
+  type SnackbarData,
+} from './provider';
 
 class SnackbarService {
   snackbarContext: SnackbarContextType | null = null;
@@ -13,7 +17,9 @@ class SnackbarService {
 
   open(data: SnackbarData, settings?: Partial<SnackbarSettings>) {
     if (!this.snackbarContext) {
-      console.error("SnackbarService is not initialized. Check if SnackbarProvider is mounted.");
+      console.error(
+        'SnackbarService is not initialized. Check if SnackbarProvider is mounted.',
+      );
       return;
     }
     this.snackbarContext.open(data, settings);
@@ -21,11 +27,13 @@ class SnackbarService {
 
   updateSettings(data: Partial<SnackbarSettings>) {
     if (!this.snackbarContext) {
-      console.error("SnackbarService is not initialized. Check if SnackbarProvider is mounted.");
+      console.error(
+        'SnackbarService is not initialized. Check if SnackbarProvider is mounted.',
+      );
       return;
     }
     if (!this.snackbarContext.updateSettings) {
-      console.error("SnackbarContext does not have updateSettings method.");
+      console.error('SnackbarContext does not have updateSettings method.');
       return;
     }
     this.snackbarContext.updateSettings(data);
@@ -33,7 +41,9 @@ class SnackbarService {
 
   close() {
     if (!this.snackbarContext) {
-      console.error("SnackbarService is not initialized. Check if SnackbarProvider is mounted.");
+      console.error(
+        'SnackbarService is not initialized. Check if SnackbarProvider is mounted.',
+      );
       return;
     }
     this.snackbarContext.close();

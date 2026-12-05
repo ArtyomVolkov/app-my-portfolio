@@ -6,10 +6,7 @@ import styles from './style.module.scss';
 
 const Pyramid = () => {
   return (
-    <Rotation
-      className={styles.pyramidWidget}
-      position={{x: 0, y: -36 }}
-    >
+    <Rotation className={styles.pyramidWidget} position={{ x: 0, y: -36 }}>
       <div className={styles.pyramid}>
         <div className={mergeClassNames([styles.plane, styles.front])} />
         <div className={mergeClassNames([styles.plane, styles.back])} />
@@ -19,6 +16,6 @@ const Pyramid = () => {
       </div>
     </Rotation>
   );
-}
+};
 
 export default Pyramid;

@@ -33,7 +33,7 @@ const toArray = (ln: ListNode | null): number[] => {
 
 const addTwoNumbers = (
   l1: ListNode | null,
-  l2: ListNode | null
+  l2: ListNode | null,
 ): ListNode | null => {
   let ln: ListNode = new ListNode(0);
   let rest = 0;

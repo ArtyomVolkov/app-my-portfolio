@@ -1,9 +1,9 @@
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef } from 'react';
 
-import { debounce } from "lodash";
-import { mergeClassNames } from "@utils/common";
+import { debounce } from 'lodash';
+import { mergeClassNames } from '@utils/common';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 type ScrollViewProps = {
   children: React.ReactNode;
@@ -53,7 +53,7 @@ const ScrollView: React.FC<ScrollViewProps> = ({
       : scrollViewRef.current!.clientHeight;
 
     bottomShadowRef.current!.style.opacity =
-      scrollWidth > clientHeight ? "1" : "0";
+      scrollWidth > clientHeight ? '1' : '0';
   };
 
   const onChangeContentSizeDebounced = debounce(onChangeContentSize, 100);
@@ -98,16 +98,16 @@ const ScrollView: React.FC<ScrollViewProps> = ({
             ref={topShadowRef}
             className={styles.topShadow}
             style={{
-              width: horizontal ? `${boxShadowHeight}px` : "100%",
-              height: horizontal ? "100%" : `${boxShadowHeight}px`,
+              width: horizontal ? `${boxShadowHeight}px` : '100%',
+              height: horizontal ? '100%' : `${boxShadowHeight}px`,
             }}
           />
           <div
             ref={bottomShadowRef}
             className={styles.bottomShadow}
             style={{
-              width: horizontal ? `${boxShadowHeight}px` : "100%",
-              height: horizontal ? "100%" : `${boxShadowHeight}px`,
+              width: horizontal ? `${boxShadowHeight}px` : '100%',
+              height: horizontal ? '100%' : `${boxShadowHeight}px`,
             }}
           />
         </>

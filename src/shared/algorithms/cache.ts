@@ -48,5 +48,4 @@ class LRUCache {
 // lruCache.get('b');    // return -1 (not found)
 // lruCache.put('e', 5); // evicts key 'c', cache is {a:1, d:4, e:5}
 
-
 export default { LRUCache };

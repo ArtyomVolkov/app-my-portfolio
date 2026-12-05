@@ -4,5 +4,5 @@ export const TECHNOLOGIES = [
   Languages.typescript,
   Technologies.redux,
   Technologies.css,
-  Technologies.materialUI
+  Technologies.materialUI,
 ];

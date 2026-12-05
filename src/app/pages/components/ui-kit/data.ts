@@ -5,5 +5,5 @@ export const TECHNOLOGIES = [
   Technologies.html,
   Technologies.css,
   Technologies.react,
-  Technologies.reactContext
+  Technologies.reactContext,
 ];

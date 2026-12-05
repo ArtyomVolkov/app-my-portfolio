@@ -21,7 +21,8 @@ export const Action = {
 export type TAction = (typeof Action)[keyof typeof Action];
 
 export type JSONObject = {
-  [key: string]: string | number | boolean | JSONObject | Array<JSONObject> | null;
+  [key: string]:
+    string | number | boolean | JSONObject | Array<JSONObject> | null;
 };
 
 export type GamePayload = {
@@ -91,7 +92,7 @@ export type IState = {
     open: boolean;
   };
   isFinish: boolean;
-}
+};
 
 const State: IState = {
   name: '',
@@ -190,15 +191,15 @@ const getGameData = () => {
     gameData.size = [DEFAULT.size[0], DEFAULT.size[1]];
     gameData.size[1] = DEFAULT.size[1];
     gameData.panel.horizontal.blank = Array(DEFAULT.size[0]).fill(
-      Array(DEFAULT.panel[0]).fill(null)
+      Array(DEFAULT.panel[0]).fill(null),
     );
     gameData.panel.vertical.blank = Array(DEFAULT.size[1]).fill(
-      Array(DEFAULT.panel[1]).fill(null)
+      Array(DEFAULT.panel[1]).fill(null),
     );
   }
 
   gameData.blank = Array(gameData.size[0]).fill(
-    Array(gameData.size[1]).fill(null)
+    Array(gameData.size[1]).fill(null),
   );
   return gameData;
 };
@@ -271,12 +272,15 @@ const reducer = (state: IState, action: { type: TAction; payload: any }) => {
   }
 };
 
-export type TDispatch = (data: { type: TAction; payload?: GamePayload | boolean | Game | Array<Array<number | null>> }) => void;
+export type TDispatch = (data: {
+  type: TAction;
+  payload?: GamePayload | boolean | Game | Array<Array<number | null>>;
+}) => void;
 
 export type GameContext = [IState, TDispatch];
 
-export const GameContext = createContext<GameContext >([State, () => null]);
-  
+export const GameContext = createContext<GameContext>([State, () => null]);
+
 const ContextProvider: React.FC<{ children: React.ReactNode }> = ({
   children,
 }) => {

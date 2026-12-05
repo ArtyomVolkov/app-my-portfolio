@@ -1,12 +1,12 @@
-import { useState } from "react";
+import { useState } from 'react';
 
-import Button from "@shared/components/ui-kit/button";
-import Divider from "@shared/components/ui-kit/divider";
-import Section from "@shared/components/section";
-import Typography from "@shared/components/ui-kit/typography";
-import modal from "@shared/components/ui-kit/modal";
+import Button from '@shared/components/ui-kit/button';
+import Divider from '@shared/components/ui-kit/divider';
+import Section from '@shared/components/section';
+import Typography from '@shared/components/ui-kit/typography';
+import modal from '@shared/components/ui-kit/modal';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 type ModalProps = {
   onClose: () => void;
@@ -145,44 +145,44 @@ const ModalsTab: React.FC = () => {
   };
 
   const openDefaultModal = () => {
-    modal.open("defaultModal", {
-      onClose: () => modal.close("defaultModal"),
+    modal.open('defaultModal', {
+      onClose: () => modal.close('defaultModal'),
     });
   };
 
   const openModalWithTitle = () => {
-    modal.open("modalWithTitle", {
+    modal.open('modalWithTitle', {
       header: <span>Modal Title</span>,
       body: <div>This is a content of modal.</div>,
-      onClose: () => modal.close("modalWithTitle"),
+      onClose: () => modal.close('modalWithTitle'),
     });
   };
 
   const openCustomModal = () => {
-    modal.open("customModal", {
-      header: "Custom Modal Title",
-      body: <CustomModal onClose={() => modal.close("customModal")} />,
-      onClose: () => modal.close("customModal"),
+    modal.open('customModal', {
+      header: 'Custom Modal Title',
+      body: <CustomModal onClose={() => modal.close('customModal')} />,
+      onClose: () => modal.close('customModal'),
     });
   };
 
   const openConfirmModal = () => {
-    modal.open("confirmModal", {
-      header: "Confirm Action",
+    modal.open('confirmModal', {
+      header: 'Confirm Action',
       backDropClose: false,
       body: (
         <ConfirmModal
-          onConfirm={() => onAction(() => modal.close("confirmModal"))}
-          onClose={() => modal.close("confirmModal")}
+          onConfirm={() => onAction(() => modal.close('confirmModal'))}
+          onClose={() => modal.close('confirmModal')}
         />
       ),
-      onClose: () => modal.close("confirmModal"),
+      onClose: () => modal.close('confirmModal'),
     });
   };
 
   const openInfoModal = () => {
-    modal.open("infoModal", {
-      header: "Information",
+    modal.open('infoModal', {
+      header: 'Information',
       body: (
         <div className={styles.modalContent}>
           <Typography variant="p">
@@ -192,38 +192,38 @@ const ModalsTab: React.FC = () => {
             <Button
               variant="solid"
               color="primary"
-              onClick={() => modal.close("infoModal")}
+              onClick={() => modal.close('infoModal')}
             >
               Got It
             </Button>
           </div>
         </div>
       ),
-      onClose: () => modal.close("infoModal"),
+      onClose: () => modal.close('infoModal'),
     });
   };
 
   const openDeleteModal = () => {
-    modal.open("deleteModal", {
-      header: "Delete Item",
+    modal.open('deleteModal', {
+      header: 'Delete Item',
       backDropClose: false,
       body: (
         <DeleteModal
-          onDelete={() => onAction(() => modal.close("deleteModal"))}
-          onClose={() => modal.close("deleteModal")}
+          onDelete={() => onAction(() => modal.close('deleteModal'))}
+          onClose={() => modal.close('deleteModal')}
         />
       ),
-      onClose: () => modal.close("deleteModal"),
+      onClose: () => modal.close('deleteModal'),
     });
   };
 
   const openMovableModal = () => {
-    modal.open("movableModal", {
-      header: "Movable Modal",
+    modal.open('movableModal', {
+      header: 'Movable Modal',
       backDropClose: false,
-      body: <MovableModal onClose={() => modal.close("movableModal")} />,
+      body: <MovableModal onClose={() => modal.close('movableModal')} />,
       movable: true,
-      onClose: () => modal.close("movableModal"),
+      onClose: () => modal.close('movableModal'),
     });
   };
 

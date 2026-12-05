@@ -5,9 +5,9 @@ import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
 import styles from './style.module.scss';
 
 interface ICellBox {
-  value: number,
-  filled: boolean,
-  onPress: (value: number) => void,
+  value: number;
+  filled: boolean;
+  onPress: (value: number) => void;
 }
 
 const CellBox: React.FC<ICellBox> = ({ value, filled, onPress }) => {
@@ -15,7 +15,7 @@ const CellBox: React.FC<ICellBox> = ({ value, filled, onPress }) => {
     if (!value) {
       return;
     }
-    onPress(!filled ? 1: 0);
+    onPress(!filled ? 1 : 0);
   };
 
   return (
@@ -24,12 +24,10 @@ const CellBox: React.FC<ICellBox> = ({ value, filled, onPress }) => {
       onClick={onToggleFilled}
       onContextMenu={(e) => e.preventDefault()}
     >
-      {
-        Boolean(filled) && <CloseRoundedIcon className={styles.crossIcon} />
-      }
-      { value }
+      {Boolean(filled) && <CloseRoundedIcon className={styles.crossIcon} />}
+      {value}
     </div>
   );
-}
+};
 
 export default CellBox;

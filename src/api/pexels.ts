@@ -1,4 +1,4 @@
-const API = "https://api.pexels.com/v1/search";
+const API = 'https://api.pexels.com/v1/search';
 
 export const getImages = async (page: number, perPage: number) => {
   try {
@@ -8,7 +8,7 @@ export const getImages = async (page: number, perPage: number) => {
         headers: {
           Authorization: import.meta.env.VITE_PEXELS_API_KEY,
         },
-      }
+      },
     );
     if (ressp.ok) {
       const data = await ressp.json();
@@ -16,7 +16,7 @@ export const getImages = async (page: number, perPage: number) => {
     }
     return null;
   } catch (error) {
-    console.error("Error fetching images from Pexels API:", error);
+    console.error('Error fetching images from Pexels API:', error);
     return null;
   }
 };

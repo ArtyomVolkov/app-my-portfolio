@@ -11,7 +11,7 @@ export type Image = {
     large: string;
     large2x: string;
   };
-}
+};
 
 type ImageCardProps = {
   data: Image;

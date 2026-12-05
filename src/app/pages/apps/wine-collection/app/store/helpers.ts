@@ -3,7 +3,7 @@ import type { TWine } from '../dto';
 const searchWineFilter = (
   search: string,
   filter: { [key: string]: [] | string },
-  wineList: Array<TWine>
+  wineList: Array<TWine>,
 ) => {
   let data = wineList ? [...wineList] : [];
   const filterKeys = filter ? Object.keys(filter) : [];
@@ -29,7 +29,6 @@ const searchWineFilter = (
       return;
     }
     data = data.filter((item) => {
-      
       if (!item[key as keyof TWine]) {
         return;
       }
@@ -37,15 +36,22 @@ const searchWineFilter = (
         return item[key] >= filterItem[0] && item[key] <= filterItem[1];
       }
       if (key === 'price') {
-        const price = Number((item[key as keyof TWine] as string).split(' ')[0]);
+        const price = Number(
+          (item[key as keyof TWine] as string).split(' ')[0],
+        );
 
         return price >= Number(filterItem[0]) && price <= Number(filterItem[1]);
       }
       if (key === 'match') {
-        const matches = (item[key as keyof TWine] as string).split(',') as string[];
+        const matches = (item[key as keyof TWine] as string).split(
+          ',',
+        ) as string[];
 
         return matches.some((opt) =>
-          opt.trim().toLowerCase().includes((filterItem as string).trim().toLowerCase())
+          opt
+            .trim()
+            .toLowerCase()
+            .includes((filterItem as string).trim().toLowerCase()),
         );
       }
       if (Array.isArray(filterItem)) {
@@ -59,7 +65,7 @@ const searchWineFilter = (
 
 const hasAnyFilter = (
   search: string,
-  filters: { [key: string]: [] | string }
+  filters: { [key: string]: [] | string },
 ) => {
   return (
     search?.length > 0 ||

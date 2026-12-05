@@ -63,7 +63,7 @@ const studentRanksMath: number[] = [1, 2, 3, 4, 5];
 const studentRanksScience: number[] = [2, 1, 4, 3, 5];
 const spearmansCorrelation = getSpearmansCorrelation(
   studentRanksMath,
-  studentRanksScience
+  studentRanksScience,
 );
 console.log('spearmansCorrelation:', spearmansCorrelation.toFixed(2)); // Output: spearmansCorrelation: 0.80 (indicating a strong positive correlation)
 

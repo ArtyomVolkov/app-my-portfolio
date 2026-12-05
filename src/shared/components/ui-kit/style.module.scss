@@ -1,9 +1,9 @@
-@use "sass:color";
+@use 'sass:color';
 
 @function from-hex-to-rgb($hex) {
-  @return color.channel($hex, "red", $space: rgb),
-    color.channel($hex, "green", $space: rgb),
-    color.channel($hex, "blue", $space: rgb);
+  @return color.channel($hex, 'red', $space: rgb),
+    color.channel($hex, 'green', $space: rgb),
+    color.channel($hex, 'blue', $space: rgb);
 }
 
 :root {
@@ -17,7 +17,7 @@
   --box-shadow-color: rgba(0, 0, 0, 0.1);
   --font-family: 'Open Sans', Tahoma, Geneva, Verdana, sans-serif;
 
-  &[data-theme="light"] {
+  &[data-theme='light'] {
     color-scheme: light;
     --bg-color: #ffffff;
     --bg-paper: #f7f7f7;
@@ -32,7 +32,7 @@
     --box-shadow-color: rgba(0, 0, 0, 0.1);
   }
 
-  &[data-theme="light-purple"] {
+  &[data-theme='light-purple'] {
     color-scheme: light;
     --bg-color: #fefaf6;
     --bg-paper: #f4f4f4;
@@ -47,7 +47,7 @@
     --box-shadow-color: rgba(0, 0, 0, 0.1);
   }
 
-  &[data-theme="light-green"] {
+  &[data-theme='light-green'] {
     color-scheme: light;
     --bg-color: #f2fcf2;
     --bg-paper: #e0f7e9;
@@ -62,14 +62,14 @@
     --box-shadow-color: rgba(0, 0, 0, 0.1);
   }
 
-  &[data-theme="dark"] {
+  &[data-theme='dark'] {
     color-scheme: dark;
     --bg-color: #19192b;
     --bg-paper: #29293f;
     --text-color: #f0f0f0;
     --border-color: #494966;
     --primary-color: #a8a7f1;
-    --secondary-color: #FFC107;
+    --secondary-color: #ffc107;
     --success-color: #28a745;
     --danger-color: #dc3545;
     --warning-color: #ffc107;
@@ -77,7 +77,7 @@
     --box-shadow-color: rgba(0, 0, 0, 0.3);
   }
 
-  &[data-theme="dark-azure"] {
+  &[data-theme='dark-azure'] {
     color-scheme: dark;
     --bg-color: #121212ff;
     --bg-paper: #2c2c2cff;
@@ -92,7 +92,7 @@
     --box-shadow-color: rgba(0, 0, 0, 0.3);
   }
 
-  &[data-theme="dark-red"] {
+  &[data-theme='dark-red'] {
     color-scheme: dark;
     --bg-color: #1a1616;
     --bg-paper: #272727;

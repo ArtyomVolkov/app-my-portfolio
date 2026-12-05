@@ -31,7 +31,7 @@ type InputProps = {
   };
   onChange?: (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
-    value?: string | number
+    value?: string | number,
   ) => void;
 } & React.InputHTMLAttributes<HTMLInputElement>;
 
@@ -65,7 +65,7 @@ const Input: React.FC<InputFieldProps> = ({
   }, [value]);
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     const inputValue = e.target.value;
 
@@ -87,7 +87,7 @@ const Input: React.FC<InputFieldProps> = ({
   };
 
   const onBlur = (
-    e: React.FocusEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.FocusEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     setFocused(false);
 

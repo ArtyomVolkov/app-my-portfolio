@@ -5,13 +5,19 @@ import { mergeClassNames } from '@utils/common';
 
 interface IColorBox {
   name: string;
-  colors: Array<string>
+  colors: Array<string>;
   active?: boolean;
   onClick?: () => void;
   circleSize?: number;
 }
 
-const ColorBox: React.FC<IColorBox> = ({ colors, name, active, onClick, circleSize = 25 }) => {
+const ColorBox: React.FC<IColorBox> = ({
+  colors,
+  name,
+  active,
+  onClick,
+  circleSize = 25,
+}) => {
   return (
     <div
       title={name}

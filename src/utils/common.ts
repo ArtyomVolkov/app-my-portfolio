@@ -1,13 +1,8 @@
 type JSONValue =
-  | string
-  | number
-  | boolean
-  | null
-  | { [key: string]: JSONValue }
-  | JSONValue[];
+  string | number | boolean | null | { [key: string]: JSONValue } | JSONValue[];
 
 export const mergeClassNames = (
-  classNames: Array<string | boolean | null | undefined> = []
+  classNames: Array<string | boolean | null | undefined> = [],
 ) => classNames.filter((item) => item).join(' ');
 
 export const formatBytes = (bytes: number, decimals = 2) => {
@@ -37,7 +32,7 @@ export const getQueryParams = () => {
       acc[key] = value;
       return acc;
     },
-    {} as Record<string, string | undefined>
+    {} as Record<string, string | undefined>,
   );
 };
 
@@ -167,7 +162,7 @@ export const getFactorial = (num: number): number => {
 
 export const debounce = (
   func: (...args: JSONValue[]) => void,
-  delay: number
+  delay: number,
 ) => {
   let timeoutId: ReturnType<typeof setTimeout>;
 

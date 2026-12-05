@@ -1,20 +1,20 @@
-import React from "react";
+import React from 'react';
 
-import { mergeClassNames } from "@utils/common";
+import { mergeClassNames } from '@utils/common';
 
-import Spinner from "../spinner";
+import Spinner from '../spinner';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 export type Color =
-  | "default"
-  | "primary"
-  | "secondary"
-  | "danger"
-  | "warning"
-  | "info"
-  | "success";
-export type Variant = "solid" | "outlined" | "dashed" | "text" | "link";
+  | 'default'
+  | 'primary'
+  | 'secondary'
+  | 'danger'
+  | 'warning'
+  | 'info'
+  | 'success';
+export type Variant = 'solid' | 'outlined' | 'dashed' | 'text' | 'link';
 
 type ButtonProps = {
   color?: Color;
@@ -28,9 +28,11 @@ type ButtonProps = {
   onClick?: (e: React.MouseEvent<HTMLButtonElement>) => void;
 };
 
-const Button: React.FC<ButtonProps & React.ButtonHTMLAttributes<HTMLButtonElement>> = ({
-  color = "default",
-  variant = "solid",
+const Button: React.FC<
+  ButtonProps & React.ButtonHTMLAttributes<HTMLButtonElement>
+> = ({
+  color = 'default',
+  variant = 'solid',
   loading = false,
   onClick,
   startIcon,

@@ -92,7 +92,7 @@ const FilterWineModal: React.FC<FilterWineModalProps> = ({ onClose }) => {
 
   const onChangeFormField = (
     name: string,
-    value: string | number | number[]
+    value: string | number | number[],
   ) => {
     setForm({
       ...form,

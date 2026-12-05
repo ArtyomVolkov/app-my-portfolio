@@ -1,4 +1,4 @@
-@use "../../style.module";
+@use '../../style.module';
 
 .wineAppWineListPage {
   display: flex;
@@ -55,7 +55,6 @@
       flex-direction: column;
 
       .wineList {
-
         .tile {
           height: 115px;
           border-radius: 10px;

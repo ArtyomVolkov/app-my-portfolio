@@ -31,7 +31,7 @@ const gridEncryption = (text: string) => {
     result.push(word);
   }
   return result.join(' ');
-}
+};
 
 export default {
   gridEncryption,

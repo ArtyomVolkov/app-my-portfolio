@@ -65,7 +65,7 @@ const WineAppSignUpPage = () => {
 
   const onCheckEmailDebounce = useCallback(
     debounce(onCheckEmail, 500, { leading: false, trailing: true }),
-    [debounce]
+    [debounce],
   );
 
   const onChangeFormField = (name: string, value: string) => {
@@ -153,8 +153,10 @@ const WineAppSignUpPage = () => {
           variant="outlined"
           label="Password"
           size="small"
-          inputProps={{
-            autoComplete: 'new-password',
+          slotProps={{
+            input: {
+              autoComplete: 'new-password',
+            },
           }}
           onChange={(e) => onChangeFormField('password', e.target.value)}
         />

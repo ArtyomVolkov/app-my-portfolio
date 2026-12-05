@@ -8,11 +8,11 @@ interface IDivider {
   classes?: {
     main?: string;
     title?: string;
-    hr?: string
+    hr?: string;
   };
 }
 
-const Divider: React.FC<IDivider> = ({title, classes}) => {
+const Divider: React.FC<IDivider> = ({ title, classes }) => {
   return (
     <div className={mergeClassNames([styles.divider, classes?.main])}>
       <span className={mergeClassNames([styles.hr, classes?.hr])} />
@@ -20,6 +20,6 @@ const Divider: React.FC<IDivider> = ({title, classes}) => {
       <span className={mergeClassNames([styles.hr, classes?.hr])} />
     </div>
   );
-}
+};
 
 export default Divider;

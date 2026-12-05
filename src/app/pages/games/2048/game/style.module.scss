@@ -1,4 +1,4 @@
-@use "../../../../../assets/styles/style-guide";
+@use '../../../../../assets/styles/style-guide';
 
 .game2048Widget {
   display: flex;
@@ -141,55 +141,55 @@
         opacity: 0.75;
       }
 
-      &[data-value="0"] {
+      &[data-value='0'] {
         background: black;
         border-color: white;
         border-style: dashed;
       }
 
-      &[data-value="2"] {
+      &[data-value='2'] {
         background-color: #ebebeb;
         color: black;
       }
 
-      &[data-value="4"] {
+      &[data-value='4'] {
         background-color: #d6d6d6;
         color: black;
       }
 
-      &[data-value="8"] {
+      &[data-value='8'] {
         background-color: #f6ad74;
       }
 
-      &[data-value="16"] {
+      &[data-value='16'] {
         background-color: #f9975f;
       }
 
-      &[data-value="32"] {
+      &[data-value='32'] {
         background-color: #f26344;
       }
 
-      &[data-value="64"] {
+      &[data-value='64'] {
         background-color: #c92e2a;
       }
 
-      &[data-value="128"] {
+      &[data-value='128'] {
         background-color: #efcc6d;
       }
 
-      &[data-value="256"] {
+      &[data-value='256'] {
         background-color: #d6b563;
       }
 
-      &[data-value="512"] {
+      &[data-value='512'] {
         background-color: #d4b464;
       }
 
-      &[data-value="1024"] {
+      &[data-value='1024'] {
         background-color: #f4c807;
       }
 
-      &[data-value="2048"] {
+      &[data-value='2048'] {
         background-color: #f3c908;
       }
 

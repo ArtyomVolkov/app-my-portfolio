@@ -7,7 +7,7 @@ import ExperienceTab from '@pages/profile/tabs/experience';
 
 import styles from './style.module.scss';
 
-const TABS:Array<TabItem> = [
+const TABS: Array<TabItem> = [
   {
     key: 'summary',
     label: 'Summary',
@@ -19,7 +19,7 @@ const TABS:Array<TabItem> = [
     label: 'Projects',
     component: <ExperienceTab />,
     icon: <AppRegistrationIcon />,
-  }
+  },
 ];
 
 const ProfileTabs = () => (

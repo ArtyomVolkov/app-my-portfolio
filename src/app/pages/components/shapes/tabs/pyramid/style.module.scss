@@ -1,7 +1,7 @@
 .pyramidWidget {
   transition: filter 0.3s;
   background: var(--bg-paper, #ebebeb);
-  
+
   &:global(.rotating) {
     filter: contrast(1.1);
     cursor: grabbing;

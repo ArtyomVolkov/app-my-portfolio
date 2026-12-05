@@ -133,7 +133,7 @@ const Dropdown: React.FC<DropdownProps> = ({
     }
 
     const selectedOptionElement = optionsRef.current.querySelector(
-      `li[data-name="option-${option}"]`
+      `li[data-name="option-${option}"]`,
     ) as HTMLLIElement;
 
     if (!selectedOptionElement) {
@@ -187,7 +187,7 @@ const Dropdown: React.FC<DropdownProps> = ({
 
     if (onSelect) {
       const selectedOptions = options.filter((opt) =>
-        selected.includes(opt.key)
+        selected.includes(opt.key),
       );
       onSelect(selectedOptions.length === 0 ? null : selectedOptions);
     }
@@ -195,7 +195,7 @@ const Dropdown: React.FC<DropdownProps> = ({
 
   const renderSelectedOptions = () => {
     const selectedOptions = options.filter((option) =>
-      selectedOption.includes(option.key)
+      selectedOption.includes(option.key),
     );
 
     if (multiple) {
@@ -294,7 +294,7 @@ const Dropdown: React.FC<DropdownProps> = ({
             </div>
           </div>,
           document.body,
-          'dropdown-portal'
+          'dropdown-portal',
         )}
     </div>
   );

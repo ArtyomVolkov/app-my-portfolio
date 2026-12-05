@@ -15,6 +15,6 @@ export const useResizeChange = (callback: (width: number) => void) => {
 
     return () => {
       window.removeEventListener('resize', onChangeResizeDebounce);
-    }
+    };
   }, []);
 };

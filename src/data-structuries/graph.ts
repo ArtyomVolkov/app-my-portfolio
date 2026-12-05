@@ -11,7 +11,7 @@ class Graph<T> {
   // Complexity: O(1)
   addVertex(vertex: T) {
     if (!this.list.has(vertex)) {
-      this.list.set(vertex, new Set<T>())
+      this.list.set(vertex, new Set<T>());
     }
   }
 
@@ -76,7 +76,7 @@ class Graph<T> {
 
   // Complexity: O(1)
   getRelations(vertex: T): Array<T> {
-    return [...this.list.get(vertex) ?? []];
+    return [...(this.list.get(vertex) ?? [])];
   }
 
   isEmpty(): boolean {
@@ -104,12 +104,12 @@ class Graph<T> {
           traverse.call(this, relation);
         }
       }
-    }
+    };
     traverse.call(this, startVertex);
   }
 
   // Complexity: O(v+e) vertex+edges
-  breadthSearch(startVertex: T,  callback: (v: T) => void) {
+  breadthSearch(startVertex: T, callback: (v: T) => void) {
     const visited = new Set<T>();
     const queue = [startVertex];
 

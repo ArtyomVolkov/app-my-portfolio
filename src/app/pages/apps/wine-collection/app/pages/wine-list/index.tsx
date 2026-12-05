@@ -37,7 +37,7 @@ const WineAppWineListPage = () => {
     return storeHelpers.searchWineFilter(
       wineList.search!,
       wineList.filters!,
-      wineList.data!
+      wineList.data!,
     );
   }, [wineList.search, wineList.data, wineList.filters]);
 

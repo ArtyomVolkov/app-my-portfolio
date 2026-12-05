@@ -16,10 +16,7 @@ const arithmeticMean = getArithmeticMean(data);
 const values = [85, 90, 78, 92];
 const weights = [3, 4, 2, 1];
 
-const getWeightedMean = (
-  values: number[],
-  weights: number[]
-): number => {
+const getWeightedMean = (values: number[], weights: number[]): number => {
   return (
     values.reduce((sum, value, index) => sum + value * weights[index], 0) /
     weights.reduce((sum, weight) => sum + weight, 0)
@@ -37,7 +34,7 @@ const getHarmonicMean = (data: number[]): number => {
   return data.length / data.reduce((sum, value) => sum + 1 / value, 0);
 };
 const harmonicMean = getHarmonicMean(speeds);
-console.log("Harmonic Mean:", harmonicMean); // Output: Harmonic Mean: 66.66666666666667
+console.log('Harmonic Mean:', harmonicMean); // Output: Harmonic Mean: 66.66666666666667
 
 // Geometric mean
 // Formula: X̄g = (x1 * x2 * ... * xn)^(1/n)
@@ -47,13 +44,13 @@ const growthRates = [1.05, 1.1, 1.08, 1.12, 1.07];
 const getGeometricMean = (data: number[]): number => {
   return Math.pow(
     data.reduce((product, value) => product * value, 1),
-    1 / data.length
+    1 / data.length,
   );
 };
 const geometricMean = getGeometricMean(growthRates);
-console.log("Arithmetic Mean:", arithmeticMean); // Output: Arithmetic Mean: 5
-console.log("Weighted Mean:", weightedMean);
-console.log("Geometric Mean:", geometricMean); // Output: Geometric Mean: 1.084471771197698
+console.log('Arithmetic Mean:', arithmeticMean); // Output: Arithmetic Mean: 5
+console.log('Weighted Mean:', weightedMean);
+console.log('Geometric Mean:', geometricMean); // Output: Geometric Mean: 1.084471771197698
 
 export default {
   getArithmeticMean,

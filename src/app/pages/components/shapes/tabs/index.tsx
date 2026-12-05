@@ -7,7 +7,7 @@ import CubeWidget from '@pages/components/shapes/tabs/cube';
 import Pyramid from '@pages/components/shapes/tabs/pyramid';
 import Sphere from '@pages/components/shapes/tabs/sphere';
 
-const TABS:Array<TabItem> = [
+const TABS: Array<TabItem> = [
   {
     key: 'cube',
     label: 'Cube',
@@ -28,11 +28,6 @@ const TABS:Array<TabItem> = [
   },
 ];
 
-const ShapeTabs = () => (
-  <InlineTabs
-    items={TABS}
-    defaultActive={TABS[0].key}
-  />
-);
+const ShapeTabs = () => <InlineTabs items={TABS} defaultActive={TABS[0].key} />;
 
 export default ShapeTabs;

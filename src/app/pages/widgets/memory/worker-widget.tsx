@@ -1,12 +1,12 @@
-import React from "react";
+import React from 'react';
 
-import Button from "@shared/components/ui-kit/button";
-import Input from "@shared/components/ui-kit/input";
-import WebWorkerService from "@services/web-worker";
-import Typography from "@shared/components/ui-kit/typography";
-import Divider from "@shared/components/ui-kit/divider";
+import Button from '@shared/components/ui-kit/button';
+import Input from '@shared/components/ui-kit/input';
+import WebWorkerService from '@services/web-worker';
+import Typography from '@shared/components/ui-kit/typography';
+import Divider from '@shared/components/ui-kit/divider';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 const MAX_RANDOM = 8;
 
@@ -38,7 +38,7 @@ const WebWorkerWidget = () => {
     const result = await worker.invokeFunction(
       complexOperation,
       inputValue,
-      MAX_RANDOM
+      MAX_RANDOM,
     );
     const endTime = performance.now();
 
@@ -103,11 +103,11 @@ const WebWorkerWidget = () => {
       <div className={styles.metrics}>
         <Typography variant="p" className={styles.result}>
           {`Result of sum: `}
-          {result !== null ? new Intl.NumberFormat().format(result) : "-"}
+          {result !== null ? new Intl.NumberFormat().format(result) : '-'}
         </Typography>
         <Typography variant="p" className={styles.executionTime}>
-          Execution time:{" "}
-          {executionTime !== null ? `${executionTime.toFixed(2)} ms` : "-"}
+          Execution time:{' '}
+          {executionTime !== null ? `${executionTime.toFixed(2)} ms` : '-'}
         </Typography>
       </div>
     </section>

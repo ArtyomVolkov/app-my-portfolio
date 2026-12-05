@@ -19,8 +19,12 @@ const GameWidget = () => {
   }, []);
 
   const [crossword, dispatch] = useContext(GameContext) as GameContext;
-  const verticalPanelRef = useRef<{ setHoverLine: (row: number, cell: number) => void }>(null);
-  const horizontalPanelRef = useRef<{ setHoverLine: (row: number, cell: number) => void }>(null);
+  const verticalPanelRef = useRef<{
+    setHoverLine: (row: number, cell: number) => void;
+  }>(null);
+  const horizontalPanelRef = useRef<{
+    setHoverLine: (row: number, cell: number) => void;
+  }>(null);
 
   const onBoxHover = (row: number, cell: number) => {
     verticalPanelRef.current?.setHoverLine(row, cell);

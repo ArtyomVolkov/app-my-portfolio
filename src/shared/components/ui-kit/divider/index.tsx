@@ -1,27 +1,27 @@
-import React, { useMemo } from "react";
+import React, { useMemo } from 'react';
 
-import { mergeClassNames } from "@utils/common";
+import { mergeClassNames } from '@utils/common';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 type DividerProps = {
   title?: string | React.ReactNode;
   height?: number;
-  align?: "left" | "center" | "right";
-  borderStyle?: "solid" | "dashed" | "dotted";
+  align?: 'left' | 'center' | 'right';
+  borderStyle?: 'solid' | 'dashed' | 'dotted';
   className?: string;
 };
 
 const Divider: React.FC<DividerProps> = ({
   title,
   height = 2,
-  align = "center",
-  borderStyle = "solid",
+  align = 'center',
+  borderStyle = 'solid',
   className,
 }) => {
   const borderRadius = useMemo(
-    () => (borderStyle === "solid" ? height / 2 : 0),
-    [height, borderStyle]
+    () => (borderStyle === 'solid' ? height / 2 : 0),
+    [height, borderStyle],
   );
   return (
     <div

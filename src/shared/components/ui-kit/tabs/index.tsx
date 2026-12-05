@@ -1,8 +1,8 @@
-import React from "react";
+import React from 'react';
 
-import { mergeClassNames } from "@utils/common";
+import { mergeClassNames } from '@utils/common';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 export type TabItem = {
   key: string;
@@ -37,7 +37,7 @@ const Tabs: React.FC<TabProps> = ({
   classes,
 }) => {
   const [activeTab, setActiveTab] = React.useState<string>(
-    defaultActive || items[0]?.key || "",
+    defaultActive || items[0]?.key || '',
   );
 
   const onSetActiveTab = (item: TabItem) => {

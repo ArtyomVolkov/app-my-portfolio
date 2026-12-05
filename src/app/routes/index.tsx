@@ -21,10 +21,7 @@ const AppRoutes = () => (
     {renderRoutes(Games)}
     {renderRoutes(Widgets)}
     {renderRoutes(Components)}
-    <Route
-      path="*"
-      element={<Page404 />}
-    />
+    <Route path="*" element={<Page404 />} />
   </Routes>
 );
 

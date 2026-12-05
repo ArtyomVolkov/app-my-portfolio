@@ -1,8 +1,8 @@
-import Typography from "@shared/components/ui-kit/typography";
-import Section from "@shared/components/section";
-import Divider from "@shared/components/ui-kit/divider";
+import Typography from '@shared/components/ui-kit/typography';
+import Section from '@shared/components/section';
+import Divider from '@shared/components/ui-kit/divider';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 const TypographyTab = () => {
   return (

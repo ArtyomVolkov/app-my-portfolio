@@ -1,4 +1,8 @@
-import { type ModalContextType, type ModalProps, type ModalStoreData } from './provider';
+import {
+  type ModalContextType,
+  type ModalProps,
+  type ModalStoreData,
+} from './provider';
 
 class ModalService implements ModalContextType {
   modalContext: ModalContextType | null = null;
@@ -21,7 +25,7 @@ class ModalService implements ModalContextType {
   open(name: string, data: ModalProps) {
     if (!this.modalContext) {
       console.error(
-        'ModalService is not initialized. Check if ModalProvider is mounted.'
+        'ModalService is not initialized. Check if ModalProvider is mounted.',
       );
       return;
     }
@@ -39,7 +43,7 @@ class ModalService implements ModalContextType {
   close(name: string) {
     if (!this.modalContext) {
       console.error(
-        'ModalService is not initialized. Check if ModalProvider is mounted.'
+        'ModalService is not initialized. Check if ModalProvider is mounted.',
       );
       return;
     }
@@ -53,7 +57,7 @@ class ModalService implements ModalContextType {
   isOpen(name: string): boolean {
     if (!this.modalContext) {
       console.error(
-        'ModalService is not initialized. Check if ModalProvider is mounted.'
+        'ModalService is not initialized. Check if ModalProvider is mounted.',
       );
       return false;
     }

@@ -83,7 +83,7 @@ const Panel: React.FC<IPanel> = ({ data, variant, refItem }) => {
               key={i}
               filled={Boolean(
                 crossword.panel[variant as keyof typeof crossword.panel]
-                  .filled?.[index]?.[i]
+                  .filled?.[index]?.[i],
               )}
               onPress={(value) => onFillBox(index, i, value)}
               value={item[item.length - 1 - i]}

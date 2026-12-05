@@ -59,7 +59,7 @@ const PuzzleTags: React.FC<PuzzleTags> = ({
   const [level, setActive] = useState(Level[defaultLevel]);
   const [items, setItems] = useState(() => generateItems(Level[defaultLevel]));
   const [zeroIndex, setZeroIndex] = useState(
-    () => Math.pow(Level[defaultLevel], 2) - 1
+    () => Math.pow(Level[defaultLevel], 2) - 1,
   );
 
   useEffect(() => {

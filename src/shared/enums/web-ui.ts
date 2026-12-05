@@ -1,7 +1,7 @@
 export const EMouseButton = {
   LEFT: 0,
   MIDDLE: 1,
-  RIGHT: 2
+  RIGHT: 2,
 };
 
 export const EList = {
@@ -14,5 +14,5 @@ export const EList = {
   Septenary: 6,
   Octonary: 7,
   Nonary: 8,
-  Denary: 9
-}
+  Denary: 9,
+};

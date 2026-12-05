@@ -31,7 +31,7 @@ const repeatedNTimes = (arr: number[]): number => {
 // O(log (m+n))
 export const findMedianSortedArrays = (
   nums1: number[],
-  nums2: number[]
+  nums2: number[],
 ): number => {
   const merge = [];
   let [i, j, m, n] = [0, 0, nums1.length, nums2.length];
@@ -68,4 +68,4 @@ export default {
   plusOne,
   repeatedNTimes,
   findMedianSortedArrays,
-}
+};

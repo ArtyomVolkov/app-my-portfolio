@@ -1,32 +1,41 @@
 import { action, makeAutoObservable, observable } from 'mobx';
 import cloneDeep from 'lodash/cloneDeep';
 
-import SudokuGenerator, { type Level } from '@pages/games/sudoku/game/generator';
-import { ModalType, type ModalType as TModal } from '@pages/games/sudoku/game/modal';
+import SudokuGenerator, {
+  type Level,
+} from '@pages/games/sudoku/game/generator';
+import {
+  ModalType,
+  type ModalType as TModal,
+} from '@pages/games/sudoku/game/modal';
 
 export type RowData = [block: number, cell: number];
 
 interface IMatrix {
-  filled: Array<Array<number>>,
-  blank: Array<Array<number>>,
-  data: Array<Array<number>>,
+  filled: Array<Array<number>>;
+  blank: Array<Array<number>>;
+  data: Array<Array<number>>;
 }
 
 interface ISudoku {
-  level: Level,
-  matrix: IMatrix,
-  hasChange: boolean,
-  hints: number,
-  active: RowData,
-  history: Array<{ block: number, cell: number, value: number }>,
-  modal: { open: boolean, type: TModal, onConfirm?: () => void},
-  setNewGame: (level: Level) => void,
-  setActive: (data: RowData) => void,
-  setModal: (data: { open: boolean, type: TModal, onConfirm?: () => void}) => void,
-  fill: (value: number) => void,
-  hint: () => void,
-  undo: () => void,
-  onChangeLevel: (level: Level) => void,
+  level: Level;
+  matrix: IMatrix;
+  hasChange: boolean;
+  hints: number;
+  active: RowData;
+  history: Array<{ block: number; cell: number; value: number }>;
+  modal: { open: boolean; type: TModal; onConfirm?: () => void };
+  setNewGame: (level: Level) => void;
+  setActive: (data: RowData) => void;
+  setModal: (data: {
+    open: boolean;
+    type: TModal;
+    onConfirm?: () => void;
+  }) => void;
+  fill: (value: number) => void;
+  hint: () => void;
+  undo: () => void;
+  onChangeLevel: (level: Level) => void;
 }
 
 class SudokuStore implements ISudoku {
@@ -64,8 +73,8 @@ class SudokuStore implements ISudoku {
     this.matrix = {
       filled: [],
       blank: [],
-      data: []
-    }
+      data: [],
+    };
     this.hasChange = false;
     this.level = level;
     this.active = [-1, -1];
@@ -73,7 +82,7 @@ class SudokuStore implements ISudoku {
     this.modal = {
       open: false,
       type: null,
-    }
+    };
     this.resetData();
   }
 
@@ -85,13 +94,13 @@ class SudokuStore implements ISudoku {
     this.modal = {
       open: false,
       type: null,
-    }
+    };
     this.matrix = {
       filled: [],
       blank: [],
-      data: []
-    }
-  }
+      data: [],
+    };
+  };
 
   private checkIsFinish = () => {
     if (!SudokuGenerator.isFinish(this.matrix.data, this.matrix.filled)) {
@@ -102,7 +111,7 @@ class SudokuStore implements ISudoku {
       type: ModalType.FINISH,
       onConfirm: () => this.setNewGame(this.level),
     });
-  }
+  };
 
   onChangeLevel(level: Level): void {
     if (!this.hasChange) {
@@ -126,7 +135,7 @@ class SudokuStore implements ISudoku {
       type: ModalType.CONFIRM,
       onConfirm: () => this.setNewGame(this.level),
     });
-  }
+  };
 
   onCloseModal = () => {
     this.setModal({
@@ -134,7 +143,7 @@ class SudokuStore implements ISudoku {
       type: null,
       onConfirm: undefined,
     });
-  }
+  };
 
   fill(value: number = 0): void {
     const [block, cell] = this.active;
@@ -175,7 +184,11 @@ class SudokuStore implements ISudoku {
     this.active = active;
   }
 
-  setModal(data: { open: boolean, type: ModalType, onConfirm?: (() => void) }): void {
+  setModal(data: {
+    open: boolean;
+    type: ModalType;
+    onConfirm?: () => void;
+  }): void {
     this.modal = data;
   }
 
@@ -187,21 +200,22 @@ class SudokuStore implements ISudoku {
     this.matrix = {
       filled: sudoku.filled,
       blank: cloneDeep(sudoku.blank),
-      data: sudoku.blank
-    }
+      data: sudoku.blank,
+    };
   }
 
   undo(): void {
     if (!this.history.length) {
       return;
     }
-    const lastItem = this.history[this.history.length-1];
-    const previousItem = this.history[this.history.length-2];
+    const lastItem = this.history[this.history.length - 1];
+    const previousItem = this.history[this.history.length - 2];
 
     this.matrix.data[lastItem.block][lastItem.cell] = 0;
 
     if (this.history.length > 1) {
-      this.matrix.data[previousItem.block][previousItem.cell] = previousItem.value;
+      this.matrix.data[previousItem.block][previousItem.cell] =
+        previousItem.value;
     }
     this.history.pop();
   }

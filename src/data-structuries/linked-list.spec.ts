@@ -8,7 +8,7 @@ describe('LinkedList', () => {
     linkedList.push('1');
     linkedList.push('2');
     linkedList.push('3');
-    expect(linkedList.toArray()).toEqual(['1', '2', '3'])
+    expect(linkedList.toArray()).toEqual(['1', '2', '3']);
   });
 
   test('pop', () => {
@@ -55,10 +55,10 @@ describe('LinkedList', () => {
     expect(linkedList.find('test')).toBeFalsy();
 
     expect(linkedList1.toArray()).toEqual([]);
-    expect(linkedList1.find(['1','2','3'])).toBeFalsy();
-    linkedList1.push(['1','2','3']);
-    expect(linkedList1.find(['2','1','3'])).toBeFalsy();
-    expect(linkedList1.find(['1','2','3'])).toBeTruthy();
+    expect(linkedList1.find(['1', '2', '3'])).toBeFalsy();
+    linkedList1.push(['1', '2', '3']);
+    expect(linkedList1.find(['2', '1', '3'])).toBeFalsy();
+    expect(linkedList1.find(['1', '2', '3'])).toBeTruthy();
   });
 
   test('reverse', () => {
@@ -68,9 +68,9 @@ describe('LinkedList', () => {
     linkedList.push('a');
     linkedList.push('b');
     linkedList.push('c');
-    expect(linkedList.toArray()).toEqual(['a','b','c']);
+    expect(linkedList.toArray()).toEqual(['a', 'b', 'c']);
     linkedList.reverse();
-    expect(linkedList.toArray()).toEqual(['c','b','a']);
+    expect(linkedList.toArray()).toEqual(['c', 'b', 'a']);
   });
 
   test('getSize', () => {
@@ -118,7 +118,11 @@ describe('LinkedList', () => {
     linkedList.push([true, false, true]);
     linkedList.push([false, true, false]);
     linkedList.push([true, false, true]);
-    expect(linkedList.toArray()).toEqual([[true, false, true], [false, true, false], [true, false, true]])
+    expect(linkedList.toArray()).toEqual([
+      [true, false, true],
+      [false, true, false],
+      [true, false, true],
+    ]);
     linkedList.clear();
     expect(linkedList.toArray()).toEqual([]);
   });

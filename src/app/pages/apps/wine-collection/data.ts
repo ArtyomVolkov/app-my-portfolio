@@ -5,5 +5,5 @@ export const TECHNOLOGIES = [
   Technologies.zustand,
   Technologies.css,
   Technologies.materialUI,
-  Tools.firebase
+  Tools.firebase,
 ];

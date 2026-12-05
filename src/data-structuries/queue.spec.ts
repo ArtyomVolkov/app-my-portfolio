@@ -25,7 +25,7 @@ describe('Queue', () => {
     queue.add(1);
     queue.add(3);
     expect(queue.isEmpty()).toBeFalsy();
-    expect(queue.contains(2)).toBeTruthy()
+    expect(queue.contains(2)).toBeTruthy();
     queue.remove();
     expect(queue.contains(2)).toBeFalsy();
     expect(queue.peek()).toBe(1);
@@ -46,7 +46,7 @@ describe('Queue', () => {
   });
 
   test('contains', () => {
-    type User = { name: string, age: number };
+    type User = { name: string; age: number };
     const queue = new Queue<User>();
 
     expect(queue.getSize()).toBe(0);
@@ -69,8 +69,12 @@ describe('Queue', () => {
 
   test('peek', () => {
     const queue = new Queue<Function>();
-    const f1 = () => { console.log('test 1') };
-    const f2 = () => { console.log('test 2') };
+    const f1 = () => {
+      console.log('test 1');
+    };
+    const f2 = () => {
+      console.log('test 2');
+    };
 
     queue.add(f1);
     queue.add(f2);

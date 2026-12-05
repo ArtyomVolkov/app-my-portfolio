@@ -1,52 +1,55 @@
-import SendRoundedIcon from "@mui/icons-material/SendRounded";
-import SettingsRoundedIcon from "@mui/icons-material/SettingsRounded";
-import AddRoundedIcon from "@mui/icons-material/AddRounded";
-import AccountBalanceRoundedIcon from "@mui/icons-material/AccountBalanceRounded";
+import SendRoundedIcon from '@mui/icons-material/SendRounded';
+import SettingsRoundedIcon from '@mui/icons-material/SettingsRounded';
+import AddRoundedIcon from '@mui/icons-material/AddRounded';
+import AccountBalanceRoundedIcon from '@mui/icons-material/AccountBalanceRounded';
 
-import Button, { type Color, type Variant } from "@shared/components/ui-kit/button";
-import Section from "@shared/components/section";
+import Button, {
+  type Color,
+  type Variant,
+} from '@shared/components/ui-kit/button';
+import Section from '@shared/components/section';
 
-import { mergeClassNames } from "@utils/common";
+import { mergeClassNames } from '@utils/common';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
-const BUTTONS: Variant[] = ["solid", "outlined", "dashed", "text", "link"];
+const BUTTONS: Variant[] = ['solid', 'outlined', 'dashed', 'text', 'link'];
 const COLORS: Color[] = [
-  "default",
-  "primary",
-  "secondary",
-  "danger",
-  "warning",
-  "info",
-  "success",
+  'default',
+  'primary',
+  'secondary',
+  'danger',
+  'warning',
+  'info',
+  'success',
 ];
 
 const STATE = [
   {
-    label: "Disabled",
-    props: { disabled: true, color: "default" as Color },
+    label: 'Disabled',
+    props: { disabled: true, color: 'default' as Color },
   },
   {
-    label: "Loading",
-    props: { loading: true, color: "primary" as Color },
+    label: 'Loading',
+    props: { loading: true, color: 'primary' as Color },
   },
 ];
 
 const ICONS = [
   {
-    label: "Start Icon",
-    props: { startIcon: <SendRoundedIcon />, color: "default" as Color },
+    label: 'Start Icon',
+    props: { startIcon: <SendRoundedIcon />, color: 'default' as Color },
   },
   {
-    label: "End Icon",
-    props: { endIcon: <SettingsRoundedIcon />, color: "primary" as Color },
+    label: 'End Icon',
+    props: { endIcon: <SettingsRoundedIcon />, color: 'primary' as Color },
   },
   {
-    label: "Two Icons",
+    label: 'Two Icons',
     props: {
       startIcon: <AddRoundedIcon />,
       endIcon: <AccountBalanceRoundedIcon />,
-      color: "secondary" as Color,
+      color: 'secondary' as Color,
     },
   },
 ];

@@ -16,7 +16,7 @@ const sum = (n: number) => {
     }
     value += m;
     return calc;
-  }
+  };
 };
 
 // function add(a: number, b: number, c: number): number => f(a)(b)(c)
@@ -26,7 +26,13 @@ const sum = (n: number) => {
 //   return a + b + c;
 // };
 
-type JSONValue = string | number | boolean | { [key: string]: JSONValue } | Array<JSONValue> | null;
+type JSONValue =
+  | string
+  | number
+  | boolean
+  | { [key: string]: JSONValue }
+  | Array<JSONValue>
+  | null;
 
 // transform add to curried version
 const toCurry = (fn: Function) => {
@@ -37,7 +43,7 @@ const toCurry = (fn: Function) => {
     return function (...args2: JSONValue[]) {
       return curried(...args, ...args2);
     };
-  }
+  };
 };
 
 // const addCurry = toCurry(add);

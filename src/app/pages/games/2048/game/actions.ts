@@ -26,7 +26,7 @@ export const loadGameData = () => {
 
 export const mergeRow = (
   data: Grid,
-  direction: RowDirection
+  direction: RowDirection,
 ): Array<number> => {
   const n = GRID_SIZE - 1;
   const merged = [];
@@ -51,7 +51,7 @@ export const mergeRow = (
 
 export const mergeCell = (
   data: Grid,
-  direction: CellDirection
+  direction: CellDirection,
 ): Array<number> => {
   const merged = [];
 
@@ -166,7 +166,7 @@ export const getScore = (grid: Grid) => {
 export const setAnimation = (
   gridRef: React.RefObject<HTMLDivElement>,
   index: number,
-  className: string
+  className: string,
 ) => {
   const cell = gridRef?.current?.children[index];
 

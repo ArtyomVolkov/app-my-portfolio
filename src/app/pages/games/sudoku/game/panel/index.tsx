@@ -17,16 +17,25 @@ import { Level } from '@pages/games/sudoku/game/generator';
 import styles from './style.module.scss';
 
 interface GamePanel {
-  level: Level,
-  hints: number,
-  history: Array<any>,
-  activeValue: number,
-  onAction: (type: TAction, data?: any) => void,
+  level: Level;
+  hints: number;
+  history: Array<any>;
+  activeValue: number;
+  onAction: (type: TAction, data?: any) => void;
 }
 
-const GamePanel: React.FC<GamePanel> = ({ level, hints, history, activeValue, onAction }) => {
+const GamePanel: React.FC<GamePanel> = ({
+  level,
+  hints,
+  history,
+  activeValue,
+  onAction,
+}) => {
   const onChangeLevel = (e: unknown) => {
-    onAction(Action.CHANGE_LEVEL, (e as { target: { value: Level } }).target.value);
+    onAction(
+      Action.CHANGE_LEVEL,
+      (e as { target: { value: Level } }).target.value,
+    );
   };
 
   return (
@@ -53,7 +62,11 @@ const GamePanel: React.FC<GamePanel> = ({ level, hints, history, activeValue, on
           <ReplayIcon fontSize="small" />
           Undo
         </Button>
-        <Button variant="outlined" onClick={() => onAction(Action.ERASE)} disabled={!activeValue}>
+        <Button
+          variant="outlined"
+          onClick={() => onAction(Action.ERASE)}
+          disabled={!activeValue}
+        >
           <BackspaceOutlinedIcon fontSize="small" />
           Erase
         </Button>
@@ -68,6 +81,6 @@ const GamePanel: React.FC<GamePanel> = ({ level, hints, history, activeValue, on
       </div>
     </div>
   );
-}
+};
 
 export default GamePanel;

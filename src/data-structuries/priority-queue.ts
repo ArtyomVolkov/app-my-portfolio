@@ -49,7 +49,7 @@ class PriorityQueue<T> {
   }
 
   // Complexity: O(1)
-  peek(): T|undefined {
+  peek(): T | undefined {
     return this.queue[0][1];
   }
 

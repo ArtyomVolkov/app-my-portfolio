@@ -8,12 +8,7 @@ import { mergeClassNames } from '@utils/common';
 
 import styles from './style.module.scss';
 
-const TechnologyPill: React.FC<ITechnology> = ({
-  id,
-  prefix,
-  label,
-  type,
-}) => {
+const TechnologyPill: React.FC<ITechnology> = ({ id, prefix, label, type }) => {
   switch (type) {
     case 'language': {
       return (
@@ -35,7 +30,10 @@ const TechnologyPill: React.FC<ITechnology> = ({
     case 'technology': {
       return (
         <Chip
-          className={mergeClassNames([styles.technologyPill, id && styles[type]])}
+          className={mergeClassNames([
+            styles.technologyPill,
+            id && styles[type],
+          ])}
           label={label}
           size="small"
           variant="outlined"

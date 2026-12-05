@@ -13,15 +13,15 @@ export const ModalType = {
   FINISH: 'FINISH',
 };
 
-export type ModalType = typeof ModalType[keyof typeof ModalType] | null;
+export type ModalType = (typeof ModalType)[keyof typeof ModalType] | null;
 
 interface Modal {
   data: {
-    open: boolean,
-    type: ModalType,
-    onConfirm?: () => void,
-  }
-  onAction: (action: TAction) => void,
+    open: boolean;
+    type: ModalType;
+    onConfirm?: () => void;
+  };
+  onAction: (action: TAction) => void;
 }
 
 const Modal: React.FC<Modal> = ({ data, onAction }) => {
@@ -46,9 +46,15 @@ const Modal: React.FC<Modal> = ({ data, onAction }) => {
         return (
           <div className={styles.modalContent}>
             <p className={styles.title}>New Game?</p>
-            <p className={styles.description}>Current game hasn't finished yet.</p>
+            <p className={styles.description}>
+              Current game hasn't finished yet.
+            </p>
             <div className={styles.actions}>
-              <Button variant="outlined" size="small" onClick={() => onAction(Action.CLOSE_MODAL)}>
+              <Button
+                variant="outlined"
+                size="small"
+                onClick={() => onAction(Action.CLOSE_MODAL)}
+              >
                 Cancel
               </Button>
               <Button variant="contained" size="small" onClick={onConfirm}>
@@ -56,15 +62,21 @@ const Modal: React.FC<Modal> = ({ data, onAction }) => {
               </Button>
             </div>
           </div>
-        )
+        );
       }
       case ModalType.FINISH: {
         return (
           <div className={styles.modalContent}>
             <p className={styles.title}>You win!</p>
-            <p className={styles.description}>Congratulations you solved this puzzle.</p>
+            <p className={styles.description}>
+              Congratulations you solved this puzzle.
+            </p>
             <div className={styles.actions}>
-              <Button variant="outlined" size="small" onClick={() => onAction(Action.CLOSE_MODAL)}>
+              <Button
+                variant="outlined"
+                size="small"
+                onClick={() => onAction(Action.CLOSE_MODAL)}
+              >
                 Cancel
               </Button>
               <Button variant="contained" size="small" onClick={onConfirm}>
@@ -84,12 +96,10 @@ const Modal: React.FC<Modal> = ({ data, onAction }) => {
         <IconButton onClick={onClose} className={styles.closeButton}>
           <Close />
         </IconButton>
-        {
-          renderContent()
-        }
+        {renderContent()}
       </div>
     </div>
   );
-}
+};
 
 export default Modal;

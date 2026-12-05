@@ -5,5 +5,5 @@ export const PUZZLE_TAGS = {
     Languages.typescript,
     Technologies.materialUI,
     Technologies.css,
-  ]
+  ],
 };

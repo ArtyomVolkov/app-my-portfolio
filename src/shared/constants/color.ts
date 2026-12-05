@@ -4,5 +4,5 @@ export const IOS_COLOR_PALETTE = [
   '#fede46',
   '#83e98c',
   '#1985b9',
-  '#8549b3'
+  '#8549b3',
 ];

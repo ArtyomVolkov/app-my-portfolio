@@ -1,10 +1,10 @@
-import Section from "@shared/components/section";
-import ColorPalette from "@shared/components/ui-kit/color-palette";
-import Divider from "@shared/components/ui-kit/divider";
-import { LightThemes, DarkThemes } from "@shared/components/ui-kit/themes";
-import { useAppStore, type Theme } from "@store/app";
+import Section from '@shared/components/section';
+import ColorPalette from '@shared/components/ui-kit/color-palette';
+import Divider from '@shared/components/ui-kit/divider';
+import { LightThemes, DarkThemes } from '@shared/components/ui-kit/themes';
+import { useAppStore, type Theme } from '@store/app';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 const ThemingTab = () => {
   const appStore = useAppStore();

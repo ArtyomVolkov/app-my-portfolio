@@ -54,7 +54,7 @@ const SnackOptions = {
 const SnackbarTab = () => {
   const openSnackbar = (
     props: Record<string, any>,
-    settings: Record<string, any>
+    settings: Record<string, any>,
   ) => {
     const id = (Math.random() * 1000).toFixed(0);
 
@@ -63,13 +63,13 @@ const SnackbarTab = () => {
         message: `This is a snackbar message! ID: ${id}`,
         ...props,
       } as SnackbarData,
-      settings
+      settings,
     );
   };
 
   const openCustomSnackbar = (
     props: Record<string, any>,
-    settings: Record<string, any>
+    settings: Record<string, any>,
   ) => {
     snackbar.open(
       {
@@ -88,7 +88,7 @@ const SnackbarTab = () => {
         },
         ...props,
       } as SnackbarData,
-      settings
+      settings,
     );
   };
 
@@ -143,7 +143,7 @@ const SnackbarTab = () => {
                       {
                         ...SnackOptions.layout.settings,
                         position,
-                      }
+                      },
                     );
                   }}
                 >
@@ -173,7 +173,7 @@ const SnackbarTab = () => {
                 onClick={() => {
                   openSnackbar(
                     SnackOptions.stack.props,
-                    SnackOptions.stack.settings
+                    SnackOptions.stack.settings,
                   );
                 }}
               >
@@ -201,13 +201,13 @@ const SnackbarTab = () => {
                           ...SnackOptions.colors.props,
                           color,
                         },
-                        SnackOptions.colors.settings
+                        SnackOptions.colors.settings,
                       );
                     }}
                   >
                     {color.charAt(0).toUpperCase() + color.slice(1)}
                   </Button>
-                )
+                ),
               )}
             </div>
             <Divider title="Custom" align="left" />
@@ -227,7 +227,7 @@ const SnackbarTab = () => {
                 onClick={() =>
                   openCustomSnackbar(
                     SnackOptions.custom.props,
-                    SnackOptions.custom.settings
+                    SnackOptions.custom.settings,
                   )
                 }
               >

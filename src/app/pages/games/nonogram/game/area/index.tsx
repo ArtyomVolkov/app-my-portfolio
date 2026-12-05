@@ -154,7 +154,7 @@ class Area extends Component<IArea> {
       this.fillItemBox(
         this.drawMode.vertical[0],
         cell,
-        Area.invertValue(this.drawMode.filled)
+        Area.invertValue(this.drawMode.filled),
       );
       this.drawMode.vertical.pop();
       return;
@@ -167,7 +167,7 @@ class Area extends Component<IArea> {
       this.fillItemBox(
         this.drawMode.vertical.pop(),
         cell,
-        Area.invertValue(this.drawMode.filled)
+        Area.invertValue(this.drawMode.filled),
       );
       return;
     }
@@ -184,7 +184,7 @@ class Area extends Component<IArea> {
       this.fillItemBox(
         row,
         this.drawMode.horizontal[0],
-        Area.invertValue(this.drawMode.filled)
+        Area.invertValue(this.drawMode.filled),
       );
       this.drawMode.horizontal.pop();
       return;
@@ -197,7 +197,7 @@ class Area extends Component<IArea> {
       this.fillItemBox(
         row,
         this.drawMode.horizontal.pop(),
-        Area.invertValue(this.drawMode.filled)
+        Area.invertValue(this.drawMode.filled),
       );
       return;
     }
@@ -209,7 +209,7 @@ class Area extends Component<IArea> {
   private fillItemBox = (
     row: number | string,
     cell: number | string,
-    value: TBoxState | number
+    value: TBoxState | number,
   ) => {
     if (isNaN(Number(row)) || isNaN(Number(cell))) {
       return;
@@ -242,7 +242,7 @@ class Area extends Component<IArea> {
             return true;
           }
           return cell === 1 && state.blank[i][j] !== cell;
-        })
+        }),
       );
 
     if (!state.isFinish && isDone) {

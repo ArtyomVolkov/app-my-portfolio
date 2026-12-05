@@ -1,8 +1,8 @@
-import React from "react";
+import React from 'react';
 
-import { mergeClassNames } from "@utils/common";
+import { mergeClassNames } from '@utils/common';
 
-import styles from "./style.module.scss";
+import styles from './style.module.scss';
 
 type SpinnerProps = {
   circleCount?: number;

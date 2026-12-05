@@ -95,7 +95,7 @@ const TooltipTab = () => {
             <Divider title="Custom Tooltip" align="left" />
             <div className={styles.row}>
               <Tooltip
-              placement='top-start'
+                placement="top-start"
                 classes={{
                   popup: styles.customTooltip,
                 }}

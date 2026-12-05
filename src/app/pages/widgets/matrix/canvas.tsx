@@ -50,7 +50,7 @@ const MatrixCanvas = () => {
     ctx: CanvasRenderingContext2D,
     w: number,
     h: number,
-    yAxisPos: number[]
+    yAxisPos: number[],
   ) => {
     ctx.fillStyle = '#0001';
     ctx.fillRect(0, 0, w, h);

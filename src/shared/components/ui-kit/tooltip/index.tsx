@@ -66,7 +66,7 @@ const Tooltip: React.FC<TooltipProps> = ({
       popupRef.current,
       vertical as VerticalPlacement,
       horizontal as HorizontalPlacement,
-      offset
+      offset,
     );
 
     popupRef.current?.setAttribute('style', styleLayout);
@@ -77,7 +77,7 @@ const Tooltip: React.FC<TooltipProps> = ({
     popup: HTMLDivElement,
     vertical: VerticalPlacement,
     horizontal: HorizontalPlacement,
-    offset: number = 0
+    offset: number = 0,
   ) => {
     const styleLayout = [];
 
@@ -100,7 +100,7 @@ const Tooltip: React.FC<TooltipProps> = ({
       styleLayout.push(`top: ${rect.top - offset}px`);
       styleLayout.push(`left: ${left}px`);
       styleLayout.push(
-        `transform: translateY(${translateY}) translateX(${translateX})`
+        `transform: translateY(${translateY}) translateX(${translateX})`,
       );
     }
 
@@ -123,7 +123,7 @@ const Tooltip: React.FC<TooltipProps> = ({
       styleLayout.push(`top: ${rect.bottom + offset}px`);
       styleLayout.push(`left: ${left}px`);
       styleLayout.push(
-        `transform: translateY(${translateY}) translateX(${translateX})`
+        `transform: translateY(${translateY}) translateX(${translateX})`,
       );
     }
 
@@ -146,7 +146,7 @@ const Tooltip: React.FC<TooltipProps> = ({
       styleLayout.push(`top: ${top}px`);
       styleLayout.push(`left: ${rect.left - offset}px`);
       styleLayout.push(
-        `transform: translateY(${translateY}) translateX(${translateX})`
+        `transform: translateY(${translateY}) translateX(${translateX})`,
       );
     }
 
@@ -170,7 +170,7 @@ const Tooltip: React.FC<TooltipProps> = ({
       styleLayout.push(`top: ${top}px`);
       styleLayout.push(`left: ${rect.right + offset}px`);
       styleLayout.push(
-        `transform: translateY(${translateY}) translateX(${translateX})`
+        `transform: translateY(${translateY}) translateX(${translateX})`,
       );
     }
 
@@ -215,7 +215,7 @@ const Tooltip: React.FC<TooltipProps> = ({
             {message || 'Tooltip message'}
           </div>,
           document.body,
-          'tooltip-portal'
+          'tooltip-portal',
         )}
     </div>
   );

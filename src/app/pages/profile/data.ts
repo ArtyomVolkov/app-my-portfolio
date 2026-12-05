@@ -1,4 +1,9 @@
-import { Languages, Tools, Technologies, type ITechnology } from '@shared/dtos/develop';
+import {
+  Languages,
+  Tools,
+  Technologies,
+  type ITechnology,
+} from '@shared/dtos/develop';
 
 export const LANGUAGES: ITechnology[] = [
   Languages.typescript,
@@ -70,8 +75,9 @@ export const TECHNOLOGIES = [
 
 export const PROJECTS = [
   {
-    name: "Freelancer at Upwork",
-    description: "Development of web and mobile applications for different clients. The main focus is on UI development, architecture design, performance optimization.",
+    name: 'Freelancer at Upwork',
+    description:
+      'Development of web and mobile applications for different clients. The main focus is on UI development, architecture design, performance optimization.',
     technologies: [
       Languages.typescript,
       Technologies.node,
@@ -96,21 +102,22 @@ export const PROJECTS = [
       Tools.figma,
     ],
     responsibilities: [
-      "Building architecture of mobile apps.",
-      "Building UI interfaces for web apps.",
-      "Implementation of custom UI-kit.",
-      "Implementation of REST api services with Node.js, Express.",
-      "Writing unit, e2e tests with Jest, Cypress, Detox.",
-      "Conduct regular code reviews to improve code quality.",
-      "Lighthouse optimization.",
-      "Bug fixing."
+      'Building architecture of mobile apps.',
+      'Building UI interfaces for web apps.',
+      'Implementation of custom UI-kit.',
+      'Implementation of REST api services with Node.js, Express.',
+      'Writing unit, e2e tests with Jest, Cypress, Detox.',
+      'Conduct regular code reviews to improve code quality.',
+      'Lighthouse optimization.',
+      'Bug fixing.',
     ],
     countryCode: 'us',
     period: 'now',
   },
   {
     name: 'WalkMe™',
-    description: 'WalkMe, the leading digital adoption platform, overlays on any application, identifying where workflows break and providing personalized guidance and automation to help your people get the job done.',
+    description:
+      'WalkMe, the leading digital adoption platform, overlays on any application, identifying where workflows break and providing personalized guidance and automation to help your people get the job done.',
     technologies: [
       Languages.typescript,
       Technologies.react,
@@ -131,7 +138,8 @@ export const PROJECTS = [
   },
   {
     name: 'Akeso',
-    description: 'Mobile app (android, ios) for manually adding of tracking health data, some kind of Health app on ios, but with a lot of settings and report generation stuff.',
+    description:
+      'Mobile app (android, ios) for manually adding of tracking health data, some kind of Health app on ios, but with a lot of settings and report generation stuff.',
     technologies: [
       Languages.typescript,
       Technologies.capacitor,
@@ -213,7 +221,8 @@ export const PROJECTS = [
   },
   {
     name: 'Seasoned',
-    description: 'Leading provider of technology solutions for the restaurant and hospitality industries. The company will aim to remove friction, reduce cost and improve matching outcomes of current hiring solutions within the foodservice industry. It is the first foodservice-centric community designed to connect workers with jobs, talent and career development opportunities.',
+    description:
+      'Leading provider of technology solutions for the restaurant and hospitality industries. The company will aim to remove friction, reduce cost and improve matching outcomes of current hiring solutions within the foodservice industry. It is the first foodservice-centric community designed to connect workers with jobs, talent and career development opportunities.',
     technologies: [
       Languages.javascript,
       Technologies.react,
@@ -235,7 +244,8 @@ export const PROJECTS = [
   },
   {
     name: 'Colligo',
-    description: 'A healthcare company which collaborates with a wide range of occupational categories in healthcare and specialize in nursing and medical care.',
+    description:
+      'A healthcare company which collaborates with a wide range of occupational categories in healthcare and specialize in nursing and medical care.',
     technologies: [
       Languages.javascript,
       Technologies.react,
@@ -259,7 +269,8 @@ export const PROJECTS = [
   },
   {
     name: 'Think Research',
-    description: 'Healthcare Software Company developing knowledge-based tools that empower clinicians to deliver the best evidence-based care to patients, driving better patient outcomes.',
+    description:
+      'Healthcare Software Company developing knowledge-based tools that empower clinicians to deliver the best evidence-based care to patients, driving better patient outcomes.',
     technologies: [
       Languages.javascript,
       Technologies.react,
@@ -285,7 +296,8 @@ export const PROJECTS = [
   },
   {
     name: 'Disney',
-    description: 'DSNY-ATHN, Disney ABC Television Group is determined to consolidate its video and game content management into the Athena Portal. The main goal of the Portal is to provide an internal powerful mechanism for content broadcasting configuration known as policies. To achieve the goal Athena Portal provides content browsing mechanism with flexible search functionality, recent activities dashboard, drag-n-drop, contextual menu, favoriting, reports generation. User roles and permission grant different access levels.',
+    description:
+      'DSNY-ATHN, Disney ABC Television Group is determined to consolidate its video and game content management into the Athena Portal. The main goal of the Portal is to provide an internal powerful mechanism for content broadcasting configuration known as policies. To achieve the goal Athena Portal provides content browsing mechanism with flexible search functionality, recent activities dashboard, drag-n-drop, contextual menu, favoriting, reports generation. User roles and permission grant different access levels.',
     technologies: [
       Languages.typescript,
       Technologies.angular,
@@ -309,7 +321,8 @@ export const PROJECTS = [
   },
   {
     name: 'Ticketmaster',
-    description: 'TKM-AMS, The primary goal of the project is to develop a tool that will quickly help customer to find required information about assets of the company such as Products, Components, Virtual Machines, Physical Servers etc (up to 50+ of different types) and be able to react efficiently during the escalation and problem solving cases. The secondary goal of the project is to deliver the solution that will be able to store and keep all information about a customer\'s assets that will be a reliable and single source of data related to properties of assets, their links in between assets and ownership relations. Currently the portal handles 32k+ of different assets, 21k+ of links in between them and is ready to grow quickly in terms of numbers with remaining uptime > 99.95 and disaster recovery plan and in terms of additional features based on core flexible search functionality.',
+    description:
+      "TKM-AMS, The primary goal of the project is to develop a tool that will quickly help customer to find required information about assets of the company such as Products, Components, Virtual Machines, Physical Servers etc (up to 50+ of different types) and be able to react efficiently during the escalation and problem solving cases. The secondary goal of the project is to deliver the solution that will be able to store and keep all information about a customer's assets that will be a reliable and single source of data related to properties of assets, their links in between assets and ownership relations. Currently the portal handles 32k+ of different assets, 21k+ of links in between them and is ready to grow quickly in terms of numbers with remaining uptime > 99.95 and disaster recovery plan and in terms of additional features based on core flexible search functionality.",
     technologies: [
       Languages.javascript,
       Technologies.react,
@@ -335,7 +348,8 @@ export const PROJECTS = [
   },
   {
     name: 'Appery.io',
-    description: 'Appery.io is a rapid development, integration and deployment platform for delivering cross-device apps in the enterprise. It combines enterprise-grade integration middleware with a browser-based rapid development environment and mobile backend services to accelerate enterprise mobilization. Appery.io enables developers and business analysts to rapidly create and run apps that help businesses of all sizes increase revenues and improve productivity.',
+    description:
+      'Appery.io is a rapid development, integration and deployment platform for delivering cross-device apps in the enterprise. It combines enterprise-grade integration middleware with a browser-based rapid development environment and mobile backend services to accelerate enterprise mobilization. Appery.io enables developers and business analysts to rapidly create and run apps that help businesses of all sizes increase revenues and improve productivity.',
     technologies: [
       Languages.javascript,
       Technologies.postgresql,

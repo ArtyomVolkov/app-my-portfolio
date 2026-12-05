@@ -5,12 +5,12 @@
 type TreeTypeData = number | string;
 
 class TreeNode<T = TreeTypeData> {
-  left: TreeNode<T>|null;
-  right: TreeNode<T>|null;
-  parent: TreeNode<T>|null;
+  left: TreeNode<T> | null;
+  right: TreeNode<T> | null;
+  parent: TreeNode<T> | null;
   value: T;
 
-  constructor(value: T, parent: TreeNode<T>|null = null) {
+  constructor(value: T, parent: TreeNode<T> | null = null) {
     this.left = null;
     this.right = null;
     this.value = value;
@@ -23,14 +23,16 @@ class TreeNode<T = TreeTypeData> {
 }
 
 class BinarySearchTree<T = TreeTypeData> {
-  private root: TreeNode<T>|null;
+  private root: TreeNode<T> | null;
 
   constructor() {
     this.root = null;
   }
 
   // Complexity: O(n)
-  *inOrderTraversal(node: TreeNode<T>|null = this.root): IterableIterator<TreeNode<T>> {
+  *inOrderTraversal(
+    node: TreeNode<T> | null = this.root,
+  ): IterableIterator<TreeNode<T>> {
     if (!node) {
       return;
     }
@@ -45,7 +47,9 @@ class BinarySearchTree<T = TreeTypeData> {
   }
 
   // Complexity: O(n)
-  *preOrderTraversal(node: TreeNode<T>|null = this.root): IterableIterator<TreeNode<T>> {
+  *preOrderTraversal(
+    node: TreeNode<T> | null = this.root,
+  ): IterableIterator<TreeNode<T>> {
     if (!node) {
       return;
     }
@@ -68,7 +72,7 @@ class BinarySearchTree<T = TreeTypeData> {
 
     let current = this.root;
 
-    while(true) {
+    while (true) {
       if (value === current.value) {
         return;
       }
@@ -104,7 +108,7 @@ class BinarySearchTree<T = TreeTypeData> {
   }
 
   // Complexity: O(log n) or O(n)
-  find(value: TreeTypeData): TreeNode<T>|null {
+  find(value: TreeTypeData): TreeNode<T> | null {
     for (let node of this.preOrderTraversal()) {
       if (node.value === value) {
         return node;
@@ -114,8 +118,8 @@ class BinarySearchTree<T = TreeTypeData> {
   }
 
   // Complexity: O(log n) or O(n)
-  getMin(): TreeTypeData|undefined {
-    let current: TreeNode<T>|null = this.root;
+  getMin(): TreeTypeData | undefined {
+    let current: TreeNode<T> | null = this.root;
 
     if (!current) {
       return undefined;
@@ -127,8 +131,8 @@ class BinarySearchTree<T = TreeTypeData> {
   }
 
   // Complexity: O(log n) or O(n)
-  getMax(): TreeTypeData|undefined {
-    let current: TreeNode<T>|null = this.root;
+  getMax(): TreeTypeData | undefined {
+    let current: TreeNode<T> | null = this.root;
 
     if (!current) {
       return undefined;
@@ -141,7 +145,9 @@ class BinarySearchTree<T = TreeTypeData> {
 
   toArray(inOrder = false): Array<TreeTypeData> {
     const values = [];
-    const iterator = inOrder ? this.inOrderTraversal() : this.preOrderTraversal();
+    const iterator = inOrder
+      ? this.inOrderTraversal()
+      : this.preOrderTraversal();
 
     for (const node of iterator) {
       values.push(node.value);

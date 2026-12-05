@@ -1,9 +1,14 @@
-import { Development, Language as ELanguage, Technology as ETechnology, Tool as ETool } from '@shared/enums/develop';
+import {
+  Development,
+  Language as ELanguage,
+  Technology as ETechnology,
+  Tool as ETool,
+} from '@shared/enums/develop';
 
-export type TechnologyType = 
-  typeof Development.PL | 
-  typeof Development.TOOL | 
-  typeof Development.TECHNOLOGY;
+export type TechnologyType =
+  | typeof Development.PL
+  | typeof Development.TOOL
+  | typeof Development.TECHNOLOGY;
 
 export interface ITechnology {
   id: string;
@@ -31,26 +36,26 @@ export const Languages: { [key: string]: ITechnology } = {
     id: ELanguage.DART,
     prefix: 'D',
     label: 'Dart',
-    type: Development.PL
+    type: Development.PL,
   },
   java: {
     id: ELanguage.JAVA,
     prefix: 'J',
     label: 'Java (core)',
-    type: Development.PL
+    type: Development.PL,
   },
   objectiveC: {
     id: ELanguage.OBJECTIVE_C,
     prefix: 'OC',
     label: 'Objective C',
-    type: Development.PL
+    type: Development.PL,
   },
   python: {
     id: ELanguage.PYTHON,
     prefix: 'PY',
     label: 'Python',
-    type: Development.PL
-  }
+    type: Development.PL,
+  },
 };
 
 export const Tools: { [key: string]: ITechnology } = {
@@ -173,273 +178,273 @@ export const Tools: { [key: string]: ITechnology } = {
     label: 'VS Code',
     link: '',
     type: Development.TOOL,
-  }
+  },
 };
 
 export const Technologies: { [key: string]: ITechnology } = {
   node: {
     id: ETechnology.NODE,
     label: 'Node',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   express: {
     id: ETechnology.EXPRESS,
     label: 'Express',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   mysql: {
     id: ETechnology.MYSQL,
     label: 'MySQL',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   postgresql: {
     id: ETechnology.POSTGRESQL,
     label: 'PostgreSQL',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   mongo: {
     id: ETechnology.MONGO,
     label: 'Mongo',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   webStorages: {
     id: ETechnology.WEB_STORAGES,
     label: 'Web-storages',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   rest: {
     id: ETechnology.REST,
     label: 'Rest API',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   graphql: {
     id: ETechnology.GRAPHQL,
     label: 'GraphQL',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   html: {
     id: ETechnology.HTML,
     label: 'HTML5',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   css: {
     id: ETechnology.CSS,
     label: 'CSS3',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   react: {
     id: ETechnology.REACT,
     label: 'React',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   reactContext: {
     id: ETechnology.REACT_CONTEXT,
     label: 'React Context',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   reactNative: {
     id: ETechnology.REACT_NATIVE,
     label: 'React Native',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   flutter: {
     id: ETechnology.FLUTTER,
     label: 'Flutter',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   [ETechnology.CAPACITOR]: {
     id: ETechnology.CAPACITOR,
     label: 'Capacitor',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   [ETechnology.MICRO_FRONT_END]: {
     id: ETechnology.MICRO_FRONT_END,
     label: 'Micro Front-End',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   angular: {
     id: ETechnology.ANGULAR,
     label: 'Angular2+',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   angularjs: {
     id: ETechnology.ANGULARJS,
     label: 'Angular.js',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   backbone: {
     id: ETechnology.BACKBONE,
     label: 'Backbone',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   jquery: {
     id: ETechnology.JQUERY,
     label: 'jQuery',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   materialUI: {
     id: ETechnology.MATERIAL_UI,
     label: 'Material UI',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   antDesign: {
     id: ETechnology.ANT_DESIGN,
     label: 'Ant Design',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   semanticUI: {
     id: ETechnology.SEMANTIC_UI,
     label: 'Semantic UI',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   kendoUI: {
     id: ETechnology.KENDO_UI,
     label: 'Kendo UI',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   bootstrap: {
     id: ETechnology.BOOTSTRAP,
     label: 'Bootstrap',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   styledComponents: {
     id: ETechnology.STYLED,
     label: 'Styled Components',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   oop: {
     id: ETechnology.OOP,
     label: 'OOP',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   fp: {
     id: ETechnology.FP,
     label: 'FP',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   tdd: {
     id: ETechnology.TDD,
     label: 'TDD',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   bdd: {
     id: ETechnology.BDD,
     label: 'BDD',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   redux: {
     id: ETechnology.REDUX,
     label: 'Redux',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   zustand: {
     id: ETechnology.ZUSTAND,
     label: 'Zustand',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   mobx: {
     id: ETechnology.MOBX,
     label: 'MobX',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   rxjs: {
     id: ETechnology.RXJS,
     label: 'RxJS',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   googleMaps: {
     id: ETechnology.GOOGLE_MAPS,
     label: 'Google Maps',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   jest: {
     id: ETechnology.JEST,
     label: 'Jest',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   cypress: {
     id: ETechnology.CYPRESS,
     label: 'Cypress',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   detox: {
     id: ETechnology.DETOX,
     label: 'Detox',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   jasmine: {
     id: ETechnology.JASMINE,
     label: 'Jasmine',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   lodash: {
     id: ETechnology.LODASH,
     label: 'Lodash',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   cryptoJS: {
     id: ETechnology.CRYPTO_JS,
     label: 'Crypto JS',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   svg: {
     id: ETechnology.SVG,
     label: 'SVG',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   d3js: {
     id: ETechnology.D3JS,
     label: 'D3js',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   canvas: {
     id: ETechnology.CANVAS,
     label: 'Canvas',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   webSocket: {
     id: ETechnology.WEB_SOCKET,
     label: 'Web Socket',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   webWorker: {
     id: ETechnology.WEB_WORKER,
     label: 'Web Worker',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   serviceWorker: {
     id: ETechnology.SERVICE_WORKER,
     label: 'Service Worker',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   jsdoc: {
     id: ETechnology.JSDOC,
     label: 'JsDoc',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   scrum: {
     id: ETechnology.SCRUM,
     label: 'Scrum',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   kanban: {
     id: ETechnology.KANBAN,
     label: 'Kanban',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   lean: {
     id: ETechnology.LEAN,
     label: 'Lean',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   exp: {
     id: ETechnology.EXP,
     label: 'Extreme Programming',
-    type: Development.TECHNOLOGY
+    type: Development.TECHNOLOGY,
   },
   pexels: {
     id: ETechnology.PEXELS,
     label: 'Pexels (api)',
-    type: Development.TECHNOLOGY
-  }
-}
+    type: Development.TECHNOLOGY,
+  },
+};

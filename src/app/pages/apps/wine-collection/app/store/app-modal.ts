@@ -23,7 +23,7 @@ export const useAppModal = create<TState & TActions>((set, get) => ({
   closeModal: (name) => {
     set({
       modals: get().modals.map((item) =>
-        item.name === name ? { ...item, open: false } : item
+        item.name === name ? { ...item, open: false } : item,
       ),
     });
 

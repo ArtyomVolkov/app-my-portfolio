@@ -15,11 +15,11 @@ type ISwitcher = {
 const ThemeSwitcher: React.FC<ISwitcher> = ({ className }) => {
   const appStore = useAppStore();
   const [darkMode, setDarkMode] = useState<boolean>(
-    appStore.theme.includes('dark')
+    appStore.theme.includes('dark'),
   );
 
   useEffect(() => {
-    setDarkMode(appStore.theme.includes("dark"));
+    setDarkMode(appStore.theme.includes('dark'));
   }, [appStore.theme]);
 
   const onToggle = () => {
